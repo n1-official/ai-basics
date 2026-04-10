@@ -1,0 +1,179 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>1-5 ハルシネーション（AIの嘘）との付き合い方 | AI Mastery</title>
+<meta name="robots" content="noindex, nofollow">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&family=Noto+Sans+JP:wght@400;500;700;800&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="../css/style.css">
+<link rel="stylesheet" href="../css/animations.css">
+</head>
+<body>
+<div class="progress-bar"></div>
+<header class="site-header">
+  <div class="container">
+    <a href="../index.html" class="site-logo">株式会社エヌイチ × AI Mastery</a>
+    <nav class="site-nav">
+      <a href="../index.html">目次</a>
+      <a href="1-1.html" class="nav-cta">Part 1</a>
+    </nav>
+  </div>
+</header>
+
+<div class="lesson-layout">
+  <aside class="lesson-sidebar">
+    <div class="sidebar-title">Part 1: AIの現在地</div>
+    <ul class="sidebar-nav">
+      <li><a href="1-1.html">1-1 なぜ今、AIで副業か</a></li>
+      <li><a href="1-2.html">1-2 AI・ML・生成AIの違い</a></li>
+      <li><a href="1-3.html">1-3 生成AIの仕組み</a></li>
+      <li><a href="1-4.html">1-4 AIの境界線</a></li>
+      <li><a href="1-5.html" class="active">1-5 ハルシネーション</a></li>
+      <li><a href="1-6.html">1-6 2026年AI業界マップ</a></li>
+    </ul>
+    <div class="sidebar-title" style="margin-top: 1.5rem;">他のPart</div>
+    <ul class="sidebar-nav">
+      <li><a href="../part0/0-1.html">Part 0: はじめに</a></li>
+      <li><a href="../part2/2-1.html">Part 2: AIツール比較</a></li>
+      <li><a href="../part3/3-1.html">Part 3: ツール図鑑</a></li>
+      <li><a href="../part4/4-1.html">Part 4: プロンプト基礎</a></li>
+      <li><a href="../part5/5-1.html">Part 5: 実践ワーク</a></li>
+      <li><a href="../part6/6-1.html">Part 6: 副業カタログ</a></li>
+      <li><a href="../part7/7-1.html">Part 7: 0→1ロードマップ</a></li>
+      <li><a href="../part8/8-1.html">Part 8: 応用編</a></li>
+      <li><a href="../part9/9-1.html">Part 9: 個別指導塾活用</a></li>
+    </ul>
+  </aside>
+
+  <article class="lesson-content">
+    <div class="lesson-header">
+      <span class="lesson-number">Part 1 · Lesson 5</span>
+      <h1 class="lesson-title">ハルシネーション — AIの嘘との付き合い方</h1>
+      <div class="lesson-meta"><span>⏱ 約5分で読める</span><span>📖 基礎知識編</span></div>
+    </div>
+
+    <div class="lesson-body">
+      <p>2023年、アメリカのある弁護士が大きな事件を起こしました。裁判の資料作成にChatGPTを使い、AIが生成した「過去の判例」をそのまま提出したのです。</p>
+
+      <p>結果、判例はすべて架空のものでした。実在しない判例を、もっともらしい体裁で完璧に捏造していたのです。弁護士は制裁を受け、AI業界では有名な警鐘事件となりました。</p>
+
+      <p>これが、あなたが絶対に知っておくべき現象<strong>「ハルシネーション」</strong>です。</p>
+
+      <h2>ハルシネーションとは何か</h2>
+
+      <p><strong>ハルシネーション（hallucination）</strong>は、本来「幻覚」を意味する医学用語です。AI業界では、<strong>「AIが事実ではないことを、さも事実のように生成してしまう現象」</strong>を指します。</p>
+
+      <p>特徴は：</p>
+
+      <ul>
+        <li>AIは自信満々に言い切る（「たぶん」「かもしれない」とは言わない）</li>
+        <li>生成される内容は文法的には完璧で、違和感がない</li>
+        <li>人名・日付・数字なども具体的に出てくるので、騙されやすい</li>
+        <li>プロでも見分けるのが難しい</li>
+      </ul>
+
+      <h2>なぜハルシネーションが起きるのか</h2>
+
+      <p>前のレッスンで説明した通り、AIは「次の単語を予測する機械」です。<strong>「正しいかどうか」は判断していません</strong>。ただ「それっぽい単語の並び」を生成しているだけ。</p>
+
+      <p>だから、学習データに存在しない質問をされても、「知りません」とは言わず、<strong>「それっぽい答えを捏造する」</strong>のです。</p>
+
+      <div class="info-box warning">
+        <div class="info-box-title">⚠️ AIに"わからない"という概念はない</div>
+        <p>AIは「自分が何を知っていて、何を知らないか」を正確に把握していません。だから、知らないことも"それっぽく"答えてしまう。これは仕様であり、完全には無くせません。</p>
+      </div>
+
+      <h2>ハルシネーションが起こりやすい5つの状況</h2>
+
+      <h3>1. マイナーな情報を聞いたとき</h3>
+      <p>有名な歴史上の人物については正確に答えますが、マイナーな地方の歴史や小さな会社の情報は平気で捏造します。</p>
+
+      <h3>2. 数字や統計を聞いたとき</h3>
+      <p>「2025年の○○市場の規模は？」のような質問に、もっともらしい数字を作ります。実際は何の根拠もない捏造の数字であることが多いです。</p>
+
+      <h3>3. 引用元を求めたとき</h3>
+      <p>「この情報のソースは？」と聞くと、実在しない論文名やURLを生成します。これが前述の弁護士事件の原因です。</p>
+
+      <h3>4. 最新情報を聞いたとき</h3>
+      <p>AIの学習カットオフ日以降の情報は、AIが"推測"で答えます。その推測はたいてい外れます。</p>
+
+      <h3>5. 日本の細かい情報を聞いたとき</h3>
+      <p>海外のAIは英語圏の情報に強く、日本のローカル情報には弱い傾向があります。日本の法律、地方の観光地、マイナーな日本企業の情報などは特に注意。</p>
+
+      <h2>ハルシネーションを防ぐ7つの実践テクニック</h2>
+
+      <h3>① 「確実な情報」と「推測」を分けてもらう</h3>
+      <p>プロンプトに「確実な情報と推測を区別して答えて」と明記するだけで、AIは推測部分を明示するようになります。</p>
+
+      <h3>② ソース付きAIを使う</h3>
+      <p>Perplexityは回答にソース（参照元URL）を付けてくれるので、ファクトチェックが容易です。重要な調べものはPerplexityを使うのが鉄則です。</p>
+
+      <h3>③ 検索機能付きのモードを使う</h3>
+      <p>ChatGPT、Claude、Geminiには「Web検索モード」があります。これを使えば、AIが最新情報を取りに行くので、ハルシネーションが激減します。</p>
+
+      <h3>④ クロスチェックする</h3>
+      <p>重要な情報は必ず<strong>2〜3個のAIに同じ質問</strong>をしてください。全部違う答えが返ってきたら、それは捏造の可能性が高い。2つが一致してたらほぼ確実です。</p>
+
+      <h3>⑤ 自分の知識がある分野で使う</h3>
+      <p>自分が専門の分野でAIを使えば、嘘にも気づけます。まったく知らない分野の情報をそのまま信じるのは超危険です。</p>
+
+      <h3>⑥ 数字は必ず一次ソースで確認</h3>
+      <p>AIが出した数字（市場規模、統計、価格など）は、絶対にそのまま使わないでください。必ず公式サイトやレポートで裏取りを。</p>
+
+      <h3>⑦ 「わからない場合は"わからない"と言って」と書く</h3>
+      <p>プロンプトに明記するだけで、AIは「ごまかさず、わからないと答える」確率が上がります。完璧ではないですが、効果はあります。</p>
+
+      <h2>ハルシネーションが"少ない"ツールの使い分け</h2>
+
+      <table>
+        <thead>
+          <tr><th>用途</th><th>おすすめツール</th><th>理由</th></tr>
+        </thead>
+        <tbody>
+          <tr><td>最新情報のリサーチ</td><td>Perplexity</td><td>ソース付き、検索ベース</td></tr>
+          <tr><td>資料を読み込んでの質疑応答</td><td>NotebookLM、Claude</td><td>学習データではなく与えた資料から答える</td></tr>
+          <tr><td>事実確認が必要な文章</td><td>Gemini（検索統合）</td><td>Google検索と連携</td></tr>
+          <tr><td>論理的な構造化</td><td>Claude</td><td>ハルシネーション発生率が比較的低い</td></tr>
+        </tbody>
+      </table>
+
+      <div class="highlight-box">
+        <h3>💡 黄金ルール</h3>
+        <p>AI副業で最も避けなければならないのは、<strong>「AIが生成した情報を、そのまま納品物に使ってクライアントに提出すること」</strong>です。ハルシネーションが含まれていたら、クライアントに恥をかかせ、自分の信用を失います。</p>
+        <p>必ず<strong>人間の目で事実確認をした上で</strong>、成果物を納品してください。これがプロの証です。</p>
+      </div>
+
+      <h2>副業としての本質</h2>
+
+      <p>実は、ハルシネーションの存在は<strong>AI副業市場が成立する理由の一つ</strong>でもあります。</p>
+
+      <p>なぜなら、AIが100%正確なら誰でも使えるからです。しかし実際はそうではない。<strong>「AIを使いこなせて、かつファクトチェックができる人」</strong>にこそ仕事が集まります。あなたの"人間の目"こそが、AI時代の付加価値なのです。</p>
+
+      <p>次のレッスンは、Part 1の最後。2026年4月時点の<strong>AI業界マップ</strong>を描きます。主要プレイヤー、勢力図、この先の見通しを俯瞰しましょう。</p>
+    </div>
+
+    <div class="lesson-nav">
+      <a href="1-4.html" class="prev">
+        <div class="lesson-nav-label">← Previous</div>
+        <div class="lesson-nav-title">1-4 AIの境界線</div>
+      </a>
+      <a href="1-6.html" class="next">
+        <div class="lesson-nav-label">Next →</div>
+        <div class="lesson-nav-title">1-6 2026年AI業界マップ</div>
+      </a>
+    </div>
+  </article>
+</div>
+
+<footer class="site-footer">
+  <div class="container">
+    <p>AI Mastery 特典 — 株式会社エヌイチ 個別指導塾ご予約者限定</p>
+    <p>© 2026 株式会社エヌイチ All rights reserved.</p>
+  </div>
+</footer>
+<script src="../js/main.js"></script>
+</body>
+</html>

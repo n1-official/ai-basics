@@ -1,0 +1,252 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>4-2 プロンプト6要素の型 | AI Mastery</title>
+<meta name="robots" content="noindex, nofollow">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&family=Noto+Sans+JP:wght@400;500;700;800&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="../css/style.css">
+<link rel="stylesheet" href="../css/animations.css">
+</head>
+<body>
+<div class="progress-bar"></div>
+<header class="site-header">
+  <div class="container">
+    <a href="../index.html" class="site-logo">株式会社エヌイチ × AI Mastery</a>
+    <nav class="site-nav">
+      <a href="../index.html">目次</a>
+      <a href="4-1.html" class="nav-cta">Part 4</a>
+    </nav>
+  </div>
+</header>
+
+<div class="lesson-layout">
+  <aside class="lesson-sidebar">
+    <div class="sidebar-title">Part 4: プロンプト基礎</div>
+    <ul class="sidebar-nav">
+      <li><a href="4-1.html">4-1 プロンプトとは</a></li>
+      <li><a href="4-2.html" class="active">4-2 6要素の型</a></li>
+      <li><a href="4-3.html">4-3 Zero/Few-Shot</a></li>
+      <li><a href="4-4.html">4-4 AIとの対話術</a></li>
+      <li><a href="4-5.html">4-5 コンテキストエンジニアリング</a></li>
+      <li><a href="4-6.html">4-6 自分専用プロンプト</a></li>
+      <li><a href="4-7.html">4-7 やってはいけない3つ</a></li>
+    </ul>
+    <div class="sidebar-title" style="margin-top: 1.5rem;">他のPart</div>
+    <ul class="sidebar-nav">
+      <li><a href="../part0/0-1.html">Part 0: はじめに</a></li>
+      <li><a href="../part1/1-1.html">Part 1: AIの現在地</a></li>
+      <li><a href="../part2/2-1.html">Part 2: AIツール比較</a></li>
+      <li><a href="../part3/3-1.html">Part 3: ツール図鑑</a></li>
+      <li><a href="../part5/5-1.html">Part 5: 実践ワーク</a></li>
+      <li><a href="../part6/6-1.html">Part 6: 副業カタログ</a></li>
+      <li><a href="../part7/7-1.html">Part 7: 0→1ロードマップ</a></li>
+      <li><a href="../part8/8-1.html">Part 8: 応用編</a></li>
+      <li><a href="../part9/9-1.html">Part 9: 個別指導塾活用</a></li>
+    </ul>
+  </aside>
+
+  <article class="lesson-content">
+    <div class="lesson-header">
+      <span class="lesson-number">Part 4 · Lesson 2</span>
+      <h1 class="lesson-title">プロンプト6要素の黄金テンプレート</h1>
+      <div class="lesson-meta"><span>⏱ 約8分で読める</span><span>⚡ プロンプト基礎</span></div>
+    </div>
+
+    <div class="lesson-body">
+      <p>プロンプトの質を劇的に上げる、<strong>魔法の型</strong>があります。これから紹介する「6要素」を全て入れれば、AIの回答は別世界のクオリティになります。</p>
+
+      <p>この6要素は、プロンプトエンジニアリングの世界で広く使われている基本形です。すべての土台となるテンプレートなので、必ず覚えてください。</p>
+
+      <h2>プロンプトの6要素</h2>
+
+      <ol>
+        <li><strong>役割</strong>（Role）：AIに"誰になって"欲しいか</li>
+        <li><strong>コンテキスト</strong>（Context）：背景情報・前提</li>
+        <li><strong>タスク</strong>（Task）：やって欲しいこと</li>
+        <li><strong>制約</strong>（Constraints）：ルール・制限事項</li>
+        <li><strong>出力形式</strong>（Format）：どう出力して欲しいか</li>
+        <li><strong>例示</strong>（Examples）：参考例（任意）</li>
+      </ol>
+
+      <p>それぞれ見ていきましょう。</p>
+
+      <h2>① 役割（Role）</h2>
+
+      <p>AIに<strong>どんな専門家・立場になって欲しいか</strong>を最初に伝えます。これでAIの回答のトーン・専門性が一気に上がります。</p>
+
+      <div class="info-box">
+        <div class="info-box-title">例</div>
+        <ul>
+          <li>「あなたは経験10年のベテランライターです」</li>
+          <li>「あなたはマーケティング戦略の専門家です」</li>
+          <li>「あなたは東大法学部卒の弁護士です」</li>
+          <li>「あなたは親しみやすい小学校の先生です」</li>
+        </ul>
+      </div>
+
+      <h2>② コンテキスト（Context）</h2>
+
+      <p>AIに<strong>「この依頼は何のためか、どういう状況か」</strong>を伝えます。これがないと、AIは的外れな回答をしやすくなります。</p>
+
+      <div class="info-box">
+        <div class="info-box-title">例</div>
+        <ul>
+          <li>「私は個人で副業ブログを運営しています。月間PV数1万です」</li>
+          <li>「読者は完全な初心者で、専門用語を知りません」</li>
+          <li>「この記事は自社製品の販売促進が目的です」</li>
+          <li>「クライアントは40代男性経営者です」</li>
+        </ul>
+      </div>
+
+      <h2>③ タスク（Task）</h2>
+
+      <p>一番重要な部分。<strong>何をして欲しいかを具体的に</strong>書きます。「書いて」「作って」だけではダメ。動詞 + 対象 + 目的を明示します。</p>
+
+      <div class="info-box">
+        <div class="info-box-title">悪い例 vs 良い例</div>
+        <p>❌ ブログ記事書いて</p>
+        <p>✅ ChatGPTの使い方を解説するブログ記事を、初心者が30分で実践できるレベルで書いてください</p>
+      </div>
+
+      <h2>④ 制約（Constraints）</h2>
+
+      <p>AIが守らなければならない<strong>ルール・条件</strong>を明記します。これがないと、AIが望まぬ方向に暴走します。</p>
+
+      <div class="info-box">
+        <div class="info-box-title">例</div>
+        <ul>
+          <li>「文字数は2000字程度」</li>
+          <li>「専門用語は使わない」</li>
+          <li>「読者に質問を3つ投げかける」</li>
+          <li>「見出しは3つまで」</li>
+          <li>「ですます調で」</li>
+        </ul>
+      </div>
+
+      <h2>⑤ 出力形式（Format）</h2>
+
+      <p>どう出力して欲しいかを指定します。<strong>整形の指定</strong>がないと、AIは勝手に形式を選びます。</p>
+
+      <div class="info-box">
+        <div class="info-box-title">例</div>
+        <ul>
+          <li>「表形式で出力」</li>
+          <li>「箇条書きで5項目」</li>
+          <li>「Markdown形式で」</li>
+          <li>「以下の構成で：導入 / 本論3つ / まとめ」</li>
+          <li>「JSON形式で出力」</li>
+        </ul>
+      </div>
+
+      <h2>⑥ 例示（Examples）</h2>
+
+      <p>任意ですが強力。<strong>こういう感じで出力して欲しい</strong>という例を示すと、AIは驚くほど精度が上がります。</p>
+
+      <div class="info-box">
+        <div class="info-box-title">例</div>
+        <pre>こういう文体で書いてください：
+「こんにちは。今日はAIの話をしようと思います。
+とはいえ、難しい話はしません。
+"AIって、結局あなたに何をしてくれるのか？"
+この1点だけに絞って、3分でお伝えします。」</pre>
+      </div>
+
+      <h2>6要素すべてを使ったプロンプト例</h2>
+
+      <p>では、6要素全てを組み合わせた実例を見てみましょう。</p>
+
+      <pre>【役割】
+あなたは経験15年のベテラン料理研究家です。
+
+【コンテキスト】
+私は一人暮らしの会社員（30代男性）で、料理はまったくの初心者です。平日の夜、仕事から帰宅して20分以内で食べたいです。冷蔵庫にある食材は鶏もも肉、卵、玉ねぎ、人参、醤油、味噌、油、米です。
+
+【タスク】
+上記の食材だけで作れる、初心者向けの晩ごはんレシピを3つ提案してください。
+
+【制約】
+- 調理時間は20分以内
+- 専門用語は使わない
+- 火加減は「強火・中火・弱火」だけで表現
+- 調味料は上記の食材に書いてあるもののみ
+
+【出力形式】
+各レシピについて以下の項目で：
+1. 料理名
+2. 材料（分量）
+3. 作り方（ステップ番号付き）
+4. ポイント（初心者向け注意点）
+5. 調理時間の目安
+
+【例】
+出力のトーン：優しく励ます感じで、「頑張って！」「きっと美味しくできますよ」のような一言を入れる</pre>
+
+      <p>こんなプロンプトを投げれば、まるでプロの料理家がマンツーマンで教えてくれているようなレシピが返ってきます。</p>
+
+      <h2>テンプレート化しておく</h2>
+
+      <div class="highlight-box">
+        <h3>🎁 コピペ用テンプレート</h3>
+        <pre>【役割】
+あなたは[専門家の属性]です。
+
+【コンテキスト】
+[背景情報、前提、対象者の属性]
+
+【タスク】
+[具体的にやって欲しいこと]
+
+【制約】
+- [ルール1]
+- [ルール2]
+- [ルール3]
+
+【出力形式】
+[どんな形で出して欲しいか]
+
+【例】
+[参考となる例があれば]</pre>
+        <p>これをメモ帳に貼り付けておいて、毎回コピペして使えば、自然とプロンプト力が身につきます。</p>
+      </div>
+
+      <h2>6要素のうち何個必要？</h2>
+
+      <p>理想は6個全部ですが、実際は<strong>3〜4個でも十分</strong>なことが多いです。</p>
+
+      <ul>
+        <li><strong>簡単なタスク</strong>：タスク + 出力形式 だけでOK</li>
+        <li><strong>中程度のタスク</strong>：役割 + タスク + 制約 + 出力形式</li>
+        <li><strong>複雑なタスク</strong>：6要素全部</li>
+      </ul>
+
+      <p>「AIの出力がイマイチ」と感じたときは、足りない要素を追加してみてください。</p>
+
+      <p>次のレッスンは、プロンプトのさらなる強化技<strong>「Zero-Shot と Few-Shot」</strong>の違いを解説します。</p>
+    </div>
+
+    <div class="lesson-nav">
+      <a href="4-1.html" class="prev">
+        <div class="lesson-nav-label">← Previous</div>
+        <div class="lesson-nav-title">4-1 プロンプトとは</div>
+      </a>
+      <a href="4-3.html" class="next">
+        <div class="lesson-nav-label">Next →</div>
+        <div class="lesson-nav-title">4-3 Zero/Few-Shot</div>
+      </a>
+    </div>
+  </article>
+</div>
+
+<footer class="site-footer">
+  <div class="container">
+    <p>AI Mastery 特典 — 株式会社エヌイチ 個別指導塾ご予約者限定</p>
+    <p>© 2026 株式会社エヌイチ All rights reserved.</p>
+  </div>
+</footer>
+<script src="../js/main.js"></script>
+</body>
+</html>

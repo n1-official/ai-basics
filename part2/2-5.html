@@ -1,0 +1,244 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>2-5 AIツール使い分け早見表 | AI Mastery</title>
+<meta name="robots" content="noindex, nofollow">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&family=Noto+Sans+JP:wght@400;500;700;800&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="../css/style.css">
+<link rel="stylesheet" href="../css/animations.css">
+</head>
+<body>
+<div class="progress-bar"></div>
+<header class="site-header">
+  <div class="container">
+    <a href="../index.html" class="site-logo">株式会社エヌイチ × AI Mastery</a>
+    <nav class="site-nav">
+      <a href="../index.html">目次</a>
+      <a href="2-1.html" class="nav-cta">Part 2</a>
+    </nav>
+  </div>
+</header>
+
+<div class="lesson-layout">
+  <aside class="lesson-sidebar">
+    <div class="sidebar-title">Part 2: AIツール比較</div>
+    <ul class="sidebar-nav">
+      <li><a href="2-1.html">2-1 ChatGPT（GPT-5.4）</a></li>
+      <li><a href="2-2.html">2-2 Claude 4.6</a></li>
+      <li><a href="2-3.html">2-3 Gemini 3.1 Pro</a></li>
+      <li><a href="2-4.html">2-4 Perplexity</a></li>
+      <li><a href="2-5.html" class="active">2-5 使い分け早見表</a></li>
+      <li><a href="2-6.html">2-6 Claude Code</a></li>
+    </ul>
+    <div class="sidebar-title" style="margin-top: 1.5rem;">他のPart</div>
+    <ul class="sidebar-nav">
+      <li><a href="../part0/0-1.html">Part 0: はじめに</a></li>
+      <li><a href="../part1/1-1.html">Part 1: AIの現在地</a></li>
+      <li><a href="../part3/3-1.html">Part 3: ツール図鑑</a></li>
+      <li><a href="../part4/4-1.html">Part 4: プロンプト基礎</a></li>
+      <li><a href="../part5/5-1.html">Part 5: 実践ワーク</a></li>
+      <li><a href="../part6/6-1.html">Part 6: 副業カタログ</a></li>
+      <li><a href="../part7/7-1.html">Part 7: 0→1ロードマップ</a></li>
+      <li><a href="../part8/8-1.html">Part 8: 応用編</a></li>
+      <li><a href="../part9/9-1.html">Part 9: 個別指導塾活用</a></li>
+    </ul>
+  </aside>
+
+  <article class="lesson-content">
+    <div class="lesson-header">
+      <span class="lesson-number">Part 2 · Lesson 5</span>
+      <h1 class="lesson-title">AIツール使い分け早見表</h1>
+      <div class="lesson-meta"><span>⏱ 約8分で読める</span><span>🛠 AIツール比較</span></div>
+    </div>
+
+    <div class="lesson-body">
+      <p>ここまで4つのAI（ChatGPT・Claude・Gemini・Perplexity）の個別解説をしてきました。このレッスンでは、それらを一望できる<strong>使い分け早見表</strong>を作ります。</p>
+
+      <p>ブックマークしておいて、「この作業どのAIでやればいいんだっけ？」と迷ったら見返せるようにしておきましょう。</p>
+
+      <h2>総合スペック比較</h2>
+
+      <table>
+        <thead>
+          <tr><th>項目</th><th>ChatGPT</th><th>Claude</th><th>Gemini</th><th>Perplexity</th></tr>
+        </thead>
+        <tbody>
+          <tr><td><strong>最新モデル</strong></td><td>GPT-5.4</td><td>Opus/Sonnet 4.6</td><td>3.1 Pro Preview</td><td>複数モデル選択可</td></tr>
+          <tr><td><strong>汎用性</strong></td><td>◎</td><td>○</td><td>○</td><td>△</td></tr>
+          <tr><td><strong>日本語品質</strong></td><td>○</td><td>◎</td><td>○</td><td>○</td></tr>
+          <tr><td><strong>長文処理</strong></td><td>○</td><td>◎</td><td>◎</td><td>△</td></tr>
+          <tr><td><strong>コード生成</strong></td><td>○</td><td>◎</td><td>○</td><td>△</td></tr>
+          <tr><td><strong>画像生成</strong></td><td>◎</td><td>×</td><td>○</td><td>△（Pro以上）</td></tr>
+          <tr><td><strong>最新情報取得</strong></td><td>○</td><td>○</td><td>◎</td><td>◎</td></tr>
+          <tr><td><strong>ハルシネーション</strong></td><td>△</td><td>△</td><td>△</td><td>◎（少）</td></tr>
+          <tr><td><strong>ソース提示</strong></td><td>△</td><td>△</td><td>○</td><td>◎</td></tr>
+          <tr><td><strong>無料版実用性</strong></td><td>△</td><td>○</td><td>○</td><td>◎</td></tr>
+        </tbody>
+      </table>
+
+      <h2>用途別ベストAI</h2>
+
+      <h3>📝 文章生成</h3>
+      <table>
+        <thead>
+          <tr><th>具体的用途</th><th>推奨AI</th><th>理由</th></tr>
+        </thead>
+        <tbody>
+          <tr><td>ブログ記事（2000〜5000字）</td><td><strong>Claude</strong></td><td>長文の品質・論理性が高い</td></tr>
+          <tr><td>SNS投稿（短文）</td><td><strong>ChatGPT</strong></td><td>簡潔にまとめる力が強い</td></tr>
+          <tr><td>小説・創作</td><td><strong>Claude</strong></td><td>文体の統一、長い一貫性</td></tr>
+          <tr><td>ビジネスメール</td><td><strong>Claude</strong></td><td>敬語のニュアンスが自然</td></tr>
+          <tr><td>キャッチコピー</td><td><strong>ChatGPT</strong></td><td>ブレストに向いている</td></tr>
+          <tr><td>英文</td><td><strong>ChatGPT / Claude</strong></td><td>両方優秀</td></tr>
+        </tbody>
+      </table>
+
+      <h3>🔍 リサーチ・分析</h3>
+      <table>
+        <thead>
+          <tr><th>具体的用途</th><th>推奨AI</th><th>理由</th></tr>
+        </thead>
+        <tbody>
+          <tr><td>市場調査・競合分析</td><td><strong>Perplexity</strong></td><td>ソース付き、最新情報</td></tr>
+          <tr><td>最新ニュースの追跡</td><td><strong>Perplexity / Gemini</strong></td><td>リアルタイム検索</td></tr>
+          <tr><td>論文・学術情報</td><td><strong>Perplexity</strong></td><td>信頼性が高い</td></tr>
+          <tr><td>資料を読み込んで分析</td><td><strong>Claude / Gemini</strong></td><td>長文処理能力</td></tr>
+          <tr><td>データ分析（CSV等）</td><td><strong>ChatGPT</strong></td><td>分析ツール内蔵</td></tr>
+        </tbody>
+      </table>
+
+      <h3>💻 プログラミング</h3>
+      <table>
+        <thead>
+          <tr><th>具体的用途</th><th>推奨AI</th><th>理由</th></tr>
+        </thead>
+        <tbody>
+          <tr><td>コード生成</td><td><strong>Claude</strong></td><td>業界最強との評価</td></tr>
+          <tr><td>バグ修正・デバッグ</td><td><strong>Claude</strong></td><td>論理的推論が得意</td></tr>
+          <tr><td>プロジェクト規模の開発</td><td><strong>Claude Code</strong></td><td>複数ファイル操作</td></tr>
+          <tr><td>Excel関数・SQL</td><td><strong>ChatGPT</strong></td><td>軽いものなら何でも</td></tr>
+          <tr><td>Google Apps Script</td><td><strong>Gemini</strong></td><td>Google統合</td></tr>
+        </tbody>
+      </table>
+
+      <h3>🎨 クリエイティブ</h3>
+      <table>
+        <thead>
+          <tr><th>具体的用途</th><th>推奨AI</th><th>理由</th></tr>
+        </thead>
+        <tbody>
+          <tr><td>画像生成（汎用）</td><td><strong>ChatGPT（DALL-E）</strong></td><td>ChatGPT内で完結</td></tr>
+          <tr><td>画像生成（アート性）</td><td><strong>Midjourney</strong></td><td>別サービス、Part 3参照</td></tr>
+          <tr><td>プレゼン資料</td><td><strong>Gemini</strong></td><td>Google Slides連携</td></tr>
+          <tr><td>動画の要約</td><td><strong>Gemini</strong></td><td>YouTube連携</td></tr>
+        </tbody>
+      </table>
+
+      <h3>📧 業務効率化</h3>
+      <table>
+        <thead>
+          <tr><th>具体的用途</th><th>推奨AI</th><th>理由</th></tr>
+        </thead>
+        <tbody>
+          <tr><td>メール返信</td><td><strong>Gemini</strong></td><td>Gmail連携</td></tr>
+          <tr><td>議事録要約</td><td><strong>Claude</strong></td><td>長文要約の精度</td></tr>
+          <tr><td>タスク管理</td><td><strong>ChatGPT</strong></td><td>カスタムGPTで自動化</td></tr>
+          <tr><td>スケジュール調整</td><td><strong>Gemini</strong></td><td>Googleカレンダー連携</td></tr>
+        </tbody>
+      </table>
+
+      <h2>予算別おすすめ構成</h2>
+
+      <h3>💰 予算 月$0（完全無料）</h3>
+      <p>無料版だけでも意外と戦えます。</p>
+      <ul>
+        <li><strong>Claude 無料版</strong>：日常のメイン（Sonnet 4.6が使える）</li>
+        <li><strong>Perplexity 無料版</strong>：リサーチ</li>
+        <li><strong>Gemini 無料版</strong>：Google連携作業</li>
+      </ul>
+      <p>ただし回数制限が厳しいので、本格的な副業には物足りなくなります。</p>
+
+      <h3>💰 予算 月$20（1つだけ有料）</h3>
+      <p>最もコスパの良いのは<strong>Claude Pro</strong>。長文と論理性で他を圧倒。副業の主力として使えます。</p>
+      <ul>
+        <li><strong>Claude Pro</strong>（$20）：メイン作業</li>
+        <li><strong>Perplexity 無料版</strong>：リサーチ補助</li>
+        <li><strong>ChatGPT 無料版</strong>：画像生成など</li>
+      </ul>
+
+      <h3>💰 予算 月$40（2つ有料）</h3>
+      <p>文章も画像も両立したい中級者向け。</p>
+      <ul>
+        <li><strong>Claude Pro</strong>（$20）：文章・コード</li>
+        <li><strong>ChatGPT Plus</strong>（$20）：画像生成・万能用</li>
+        <li><strong>Perplexity 無料版</strong>：リサーチ</li>
+      </ul>
+
+      <h3>💰 予算 月$60（本気のプロ構成）</h3>
+      <ul>
+        <li><strong>Claude Pro</strong>（$20）</li>
+        <li><strong>ChatGPT Plus</strong>（$20）</li>
+        <li><strong>Perplexity Pro</strong>（$20）</li>
+      </ul>
+      <p>これで主要AI全て有料化。フルパワーで仕事できます。</p>
+
+      <h3>💰 予算 月$100〜$200（エンジニアリング特化）</h3>
+      <ul>
+        <li><strong>Claude Max 5x or 20x</strong>（$100〜200）：Claude Codeフル活用</li>
+        <li><strong>ChatGPT Plus</strong>（$20）</li>
+        <li><strong>Perplexity Pro</strong>（$20）</li>
+      </ul>
+      <p>コードを書く副業をするならこのレベル。</p>
+
+      <h2>黄金の組み合わせパターン</h2>
+
+      <div class="highlight-box">
+        <h3>🏆 プロ御用達の3AI連携</h3>
+        <ol>
+          <li><strong>リサーチ → Perplexity</strong>（事実とソースを集める）</li>
+          <li><strong>執筆 → Claude</strong>（集めた情報を元に長文を書く）</li>
+          <li><strong>画像 → ChatGPT（DALL-E）</strong>（アイキャッチ等を生成）</li>
+        </ol>
+        <p>この3つを組み合わせれば、ブログ記事 / レポート / コラム / SNS投稿、ほぼすべての文章+画像仕事がカバーできます。月$60で最強の副業環境が整います。</p>
+      </div>
+
+      <h2>覚えておきたい3つの格言</h2>
+
+      <div class="info-box">
+        <div class="info-box-title">💎 AIプロの鉄則</div>
+        <ul>
+          <li><strong>「1つのAIにすべてを求めるな」</strong> — 得意領域で使い分ける</li>
+          <li><strong>「無料で試して、有料で稼ぐ」</strong> — まず無料版で肌感覚を掴む</li>
+          <li><strong>「AIは道具、主役はあなた」</strong> — 選ぶのも使うのもあなた次第</li>
+        </ul>
+      </div>
+
+      <p>次はPart 2の最終レッスン。2026年に"最強"と呼ばれている<strong>Claude Code</strong>を特集します。エンジニアリング領域で地殻変動を起こしているこのツールは、あなたの副業視野を一気に広げるかもしれません。</p>
+    </div>
+
+    <div class="lesson-nav">
+      <a href="2-4.html" class="prev">
+        <div class="lesson-nav-label">← Previous</div>
+        <div class="lesson-nav-title">2-4 Perplexity</div>
+      </a>
+      <a href="2-6.html" class="next">
+        <div class="lesson-nav-label">Next →</div>
+        <div class="lesson-nav-title">2-6 Claude Code</div>
+      </a>
+    </div>
+  </article>
+</div>
+
+<footer class="site-footer">
+  <div class="container">
+    <p>AI Mastery 特典 — 株式会社エヌイチ 個別指導塾ご予約者限定</p>
+    <p>© 2026 株式会社エヌイチ All rights reserved.</p>
+  </div>
+</footer>
+<script src="../js/main.js"></script>
+</body>
+</html>

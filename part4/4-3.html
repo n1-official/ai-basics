@@ -1,0 +1,215 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>4-3 Zero-Shot vs Few-Shot | AI Mastery</title>
+<meta name="robots" content="noindex, nofollow">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&family=Noto+Sans+JP:wght@400;500;700;800&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="../css/style.css">
+<link rel="stylesheet" href="../css/animations.css">
+</head>
+<body>
+<div class="progress-bar"></div>
+<header class="site-header">
+  <div class="container">
+    <a href="../index.html" class="site-logo">株式会社エヌイチ × AI Mastery</a>
+    <nav class="site-nav">
+      <a href="../index.html">目次</a>
+      <a href="4-1.html" class="nav-cta">Part 4</a>
+    </nav>
+  </div>
+</header>
+
+<div class="lesson-layout">
+  <aside class="lesson-sidebar">
+    <div class="sidebar-title">Part 4: プロンプト基礎</div>
+    <ul class="sidebar-nav">
+      <li><a href="4-1.html">4-1 プロンプトとは</a></li>
+      <li><a href="4-2.html">4-2 6要素の型</a></li>
+      <li><a href="4-3.html" class="active">4-3 Zero/Few-Shot</a></li>
+      <li><a href="4-4.html">4-4 AIとの対話術</a></li>
+      <li><a href="4-5.html">4-5 コンテキストエンジニアリング</a></li>
+      <li><a href="4-6.html">4-6 自分専用プロンプト</a></li>
+      <li><a href="4-7.html">4-7 やってはいけない3つ</a></li>
+    </ul>
+    <div class="sidebar-title" style="margin-top: 1.5rem;">他のPart</div>
+    <ul class="sidebar-nav">
+      <li><a href="../part0/0-1.html">Part 0: はじめに</a></li>
+      <li><a href="../part1/1-1.html">Part 1: AIの現在地</a></li>
+      <li><a href="../part2/2-1.html">Part 2: AIツール比較</a></li>
+      <li><a href="../part3/3-1.html">Part 3: ツール図鑑</a></li>
+      <li><a href="../part5/5-1.html">Part 5: 実践ワーク</a></li>
+      <li><a href="../part6/6-1.html">Part 6: 副業カタログ</a></li>
+      <li><a href="../part7/7-1.html">Part 7: 0→1ロードマップ</a></li>
+      <li><a href="../part8/8-1.html">Part 8: 応用編</a></li>
+      <li><a href="../part9/9-1.html">Part 9: 個別指導塾活用</a></li>
+    </ul>
+  </aside>
+
+  <article class="lesson-content">
+    <div class="lesson-header">
+      <span class="lesson-number">Part 4 · Lesson 3</span>
+      <h1 class="lesson-title">Zero-Shot vs Few-Shot — 例示の威力</h1>
+      <div class="lesson-meta"><span>⏱ 約6分で読める</span><span>⚡ プロンプト基礎</span></div>
+    </div>
+
+    <div class="lesson-body">
+      <p>前のレッスンで「6要素の6番目：例示（Examples）」に少し触れました。このレッスンでは、例示の威力を深掘りします。キーワードは<strong>「Zero-Shot」と「Few-Shot」</strong>です。</p>
+
+      <h2>Zero-Shot（ゼロショット）とは</h2>
+
+      <p>例示なしで、いきなりAIにタスクを依頼することを<strong>Zero-Shot</strong>と呼びます。「例を0個与える」という意味。</p>
+
+      <p>例：</p>
+      <pre>次の商品のキャッチコピーを5つ考えてください：
+商品名：オーガニックシャンプー
+特徴：無添加、天然由来、香りが良い</pre>
+
+      <p>これがZero-Shotのプロンプト。AIは例を見ずに、いきなりキャッチコピーを作ります。</p>
+
+      <h2>Few-Shot（フューショット）とは</h2>
+
+      <p>AIに<strong>いくつか例を見せてから</strong>、同じ形式でタスクをさせるのが<strong>Few-Shot</strong>です。「Few = 少数」、つまり「少数の例を与える」という意味。</p>
+
+      <p>例：</p>
+      <pre>以下の例を参考に、商品のキャッチコピーを5つ考えてください。
+
+【例1】
+商品：高級チョコレート
+コピー：「贅沢は、ひと粒から始まる。」
+
+【例2】
+商品：スポーツドリンク
+コピー：「一歩先の自分に、出会おう。」
+
+【例3】
+商品：ワイン
+コピー：「物語は、乾杯から始まる。」
+
+---
+【課題】
+商品：オーガニックシャンプー</pre>
+
+      <p>AIは例を見て、<strong>「こういうスタイルのコピーを作ればいいんだな」</strong>と学習し、同じトーンの回答を返します。</p>
+
+      <h2>なぜFew-Shotが強力なのか</h2>
+
+      <h3>① AIは"真似"が得意</h3>
+      <p>AIの本質は「パターンマッチング」です。例を見せると、そのパターンを瞬時に掴んで、同じ形式で生成してくれます。</p>
+
+      <h3>② 長い指示よりも例の方が伝わる</h3>
+      <p>「カジュアルで、でも高級感があって、ちょっと詩的な感じで...」と言葉で説明するより、<strong>そういうコピーを3つ見せた方が</strong>、AIは圧倒的に正確に理解します。</p>
+
+      <h3>③ 再現性が上がる</h3>
+      <p>Few-Shotを使うと、回答のブレが減ります。同じプロンプトで何度実行しても、似たようなクオリティの回答が返ります。</p>
+
+      <h2>Few-Shotの効果 — 実例比較</h2>
+
+      <h3>Zero-Shotの結果</h3>
+      <pre>【プロンプト】
+「健康食品のキャッチコピーを3つ」
+
+【AIの回答】
+1. 健康は毎日の習慣から
+2. あなたの身体に優しい選択
+3. 自然がくれた、最高の贈り物</pre>
+
+      <p>普通、無難ですが、印象に残らない。</p>
+
+      <h3>Few-Shotの結果</h3>
+      <pre>【プロンプト】
+以下のトーンで、健康食品のキャッチコピーを3つ作ってください。
+
+例1：「人生で一番大切なのは、明日の自分。」
+例2：「食事が変われば、朝の目覚めが変わる。」
+例3：「今日、ひと匙。未来、ひと呼吸。」
+
+【AIの回答】
+1. 体が喜ぶ。だから、心も喜ぶ。
+2. 小さなひと粒で、大きな変化を。
+3. 今食べるものが、5年後のあなた。</pre>
+
+      <p>例示を与えたことで、<strong>トーンが完全に揃った独創的なコピー</strong>が出てきました。</p>
+
+      <h2>Few-Shotの効果的な使い方</h2>
+
+      <h3>① 例は2〜5個が最適</h3>
+      <p>1個だと弱い、6個以上だとプロンプトが長くなりすぎる。<strong>3個が黄金</strong>と言われています。</p>
+
+      <h3>② 良い例を選ぶ</h3>
+      <p>AIは与えた例のパターンを忠実に真似します。例のクオリティが低いと、出力もそれに引っ張られます。<strong>"理想のアウトプット"そのものを例として与えてください。</strong></p>
+
+      <h3>③ 多様性のある例を入れる</h3>
+      <p>全部同じパターンの例だと、AIが狭いパターンに固定されます。少しバリエーションのある例を入れると、AIもバリエーションのある出力をします。</p>
+
+      <h3>④ フォーマットを揃える</h3>
+      <p>例のフォーマット（構造）を統一しておくと、AIはそのフォーマットを継承します。</p>
+
+      <h2>こういう場面で使う</h2>
+
+      <table>
+        <thead>
+          <tr><th>場面</th><th>Few-Shotが有効か</th></tr>
+        </thead>
+        <tbody>
+          <tr><td>シンプルな質問・要約</td><td>不要（Zero-Shotで十分）</td></tr>
+          <tr><td>特殊なトーン・文体の文章</td><td>◎ 必須</td></tr>
+          <tr><td>データの整形・抽出</td><td>◎ フォーマット指定に効果絶大</td></tr>
+          <tr><td>コードの生成</td><td>○ パターン例があると品質UP</td></tr>
+          <tr><td>分類タスク（感情分析など）</td><td>◎ 例で基準を明示</td></tr>
+          <tr><td>クリエイティブな創作</td><td>◎ トーンの統一に必須</td></tr>
+        </tbody>
+      </table>
+
+      <h2>応用：Chain of Thought（思考の連鎖）</h2>
+
+      <p>Few-Shotの高度な応用として、<strong>「例の中で段階的な思考プロセスも見せる」</strong>というテクニックがあります。</p>
+
+      <pre>【例】
+問題：りんごが3個あります。2個買い足しました。何個？
+思考：元々3個、買い足した2個を足す → 3+2=5
+答え：5個
+
+【課題】
+問題：バナナが10本あります。3本食べました。何本？</pre>
+
+      <p>このように「思考の過程」も例示すると、AIは<strong>論理的に考える力</strong>を発揮しやすくなります。複雑な推論が必要な場面で有効です。</p>
+
+      <div class="info-box success">
+        <div class="info-box-title">💎 まとめ</div>
+        <ul>
+          <li><strong>Zero-Shot</strong>：例なしで依頼。手軽だが、精度はプロンプト次第</li>
+          <li><strong>Few-Shot</strong>：2〜5個の例を与える。精度が格段に上がる</li>
+          <li>トーンの統一、データ整形、創作系では<strong>Few-Shot必須</strong></li>
+          <li>例の質が回答の質を決める</li>
+        </ul>
+      </div>
+
+      <p>次のレッスンは、<strong>AIとの対話術</strong>。一度のプロンプトで完璧を求めるのではなく、会話を重ねて品質を引き上げる方法を解説します。</p>
+    </div>
+
+    <div class="lesson-nav">
+      <a href="4-2.html" class="prev">
+        <div class="lesson-nav-label">← Previous</div>
+        <div class="lesson-nav-title">4-2 6要素の型</div>
+      </a>
+      <a href="4-4.html" class="next">
+        <div class="lesson-nav-label">Next →</div>
+        <div class="lesson-nav-title">4-4 AIとの対話術</div>
+      </a>
+    </div>
+  </article>
+</div>
+
+<footer class="site-footer">
+  <div class="container">
+    <p>AI Mastery 特典 — 株式会社エヌイチ 個別指導塾ご予約者限定</p>
+    <p>© 2026 株式会社エヌイチ All rights reserved.</p>
+  </div>
+</footer>
+<script src="../js/main.js"></script>
+</body>
+</html>

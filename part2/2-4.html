@@ -1,0 +1,206 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>2-4 Perplexity 徹底解説 | AI Mastery</title>
+<meta name="robots" content="noindex, nofollow">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&family=Noto+Sans+JP:wght@400;500;700;800&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="../css/style.css">
+<link rel="stylesheet" href="../css/animations.css">
+</head>
+<body>
+<div class="progress-bar"></div>
+<header class="site-header">
+  <div class="container">
+    <a href="../index.html" class="site-logo">株式会社エヌイチ × AI Mastery</a>
+    <nav class="site-nav">
+      <a href="../index.html">目次</a>
+      <a href="2-1.html" class="nav-cta">Part 2</a>
+    </nav>
+  </div>
+</header>
+
+<div class="lesson-layout">
+  <aside class="lesson-sidebar">
+    <div class="sidebar-title">Part 2: AIツール比較</div>
+    <ul class="sidebar-nav">
+      <li><a href="2-1.html">2-1 ChatGPT（GPT-5.4）</a></li>
+      <li><a href="2-2.html">2-2 Claude 4.6</a></li>
+      <li><a href="2-3.html">2-3 Gemini 3.1 Pro</a></li>
+      <li><a href="2-4.html" class="active">2-4 Perplexity</a></li>
+      <li><a href="2-5.html">2-5 使い分け早見表</a></li>
+      <li><a href="2-6.html">2-6 Claude Code</a></li>
+    </ul>
+    <div class="sidebar-title" style="margin-top: 1.5rem;">他のPart</div>
+    <ul class="sidebar-nav">
+      <li><a href="../part0/0-1.html">Part 0: はじめに</a></li>
+      <li><a href="../part1/1-1.html">Part 1: AIの現在地</a></li>
+      <li><a href="../part3/3-1.html">Part 3: ツール図鑑</a></li>
+      <li><a href="../part4/4-1.html">Part 4: プロンプト基礎</a></li>
+      <li><a href="../part5/5-1.html">Part 5: 実践ワーク</a></li>
+      <li><a href="../part6/6-1.html">Part 6: 副業カタログ</a></li>
+      <li><a href="../part7/7-1.html">Part 7: 0→1ロードマップ</a></li>
+      <li><a href="../part8/8-1.html">Part 8: 応用編</a></li>
+      <li><a href="../part9/9-1.html">Part 9: 個別指導塾活用</a></li>
+    </ul>
+  </aside>
+
+  <article class="lesson-content">
+    <div class="lesson-header">
+      <span class="lesson-number">Part 2 · Lesson 4</span>
+      <h1 class="lesson-title">Perplexity — リサーチ特化の信頼性AI</h1>
+      <div class="lesson-meta"><span>⏱ 約8分で読める</span><span>🛠 AIツール比較</span></div>
+    </div>
+
+    <div class="lesson-body">
+      <p>「AIの嘘（ハルシネーション）が怖い」— Part 1-5で学んだこの問題を、根本から解決しようとしているAIがあります。それが<strong>Perplexity</strong>です。</p>
+
+      <p>Perplexityは2022年に設立されたスタートアップで、<strong>「検索とAIの融合」</strong>という新しいジャンルを開拓。2026年には年間売上（ARR）が約4.5億ドルに達し、最も勢いのあるAI企業の一つとなっています。</p>
+
+      <h2>基本情報</h2>
+
+      <table>
+        <tbody>
+          <tr><td><strong>開発元</strong></td><td>Perplexity AI（アメリカ）</td></tr>
+          <tr><td><strong>URL</strong></td><td><a href="https://perplexity.ai" target="_blank" rel="noopener">perplexity.ai</a></td></tr>
+          <tr><td><strong>特徴</strong></td><td>検索特化、ソース付き回答、ハルシネーション激減</td></tr>
+          <tr><td><strong>利用モデル</strong></td><td>Claude Sonnet 4.6、GPT-5.4、自社モデル等を切り替え可能</td></tr>
+        </tbody>
+      </table>
+
+      <h2>Perplexityの何が画期的なのか</h2>
+
+      <h3>① 回答にソース（参照元）が必ず付く</h3>
+      <p>これが最大の特徴。Perplexityに質問すると、<strong>回答の中に参照元のWebサイトのリンクが埋め込まれて</strong>返ってきます。</p>
+
+      <p>例：「2026年のAI市場規模は？」と聞くと、回答に「出典：McKinseyレポート」「出典：Gartner 2026」のようなリンクが並びます。クリックすれば元のソースに飛べるので、<strong>すぐに事実確認できる</strong>のです。</p>
+
+      <h3>② リアルタイムで検索する</h3>
+      <p>ChatGPTやClaudeは基本的に学習済みの知識で答えますが、Perplexityは質問のたびにWeb検索を行い、その結果を元に回答を組み立てます。だから<strong>常に最新情報</strong>を返せます。</p>
+
+      <h3>③ ハルシネーションが激減する</h3>
+      <p>Web検索の結果に基づいて回答するので、捏造が起こりにくい構造。もちろんゼロではありませんが、他のAIと比べて圧倒的に安全。</p>
+
+      <h3>④ 「Deep Research」モード</h3>
+      <p>通常の質問の数十倍の深さでリサーチするモード。複数のソースを横断的に調査し、マーケットレポートのようなレベルの回答を生成します。</p>
+
+      <h3>⑤ Perplexity Computer（エージェント）</h3>
+      <p>2026年2月にリリースされた新機能。<strong>「マーケットリサーチして競合他社の分析レポートを作って」</strong>と頼めば、Perplexityが自律的に調査・分析・レポート作成を実行。時間のかかるリサーチタスクを自動化できます。</p>
+
+      <h3>⑥ Comet（AIブラウザ）</h3>
+      <p>Perplexityが提供する"AI内蔵ブラウザ"。通常のブラウザのようにWebを見ながら、AIが横でサポートしてくれます。Amazonなどの一部サイトとは利用制限の裁判があり話題にもなりましたが、リサーチ用途では強力。</p>
+
+      <h2>Perplexityの強み</h2>
+
+      <h3>① 信頼性が圧倒的</h3>
+      <p>ソース付きの回答 + Web検索ベース = ハルシネーション最小。クライアントに提出するレポートの下調べで使うなら、まずPerplexity。</p>
+
+      <h3>② モデル切り替え</h3>
+      <p>Proプランでは、回答を生成するAIモデルを自分で選べます（Claude Sonnet 4.6、GPT-5.4、自社モデル等）。用途に応じて最適なモデルを使い分け可能。</p>
+
+      <h3>③ 無料版がかなり使える</h3>
+      <p>無料版でも基本機能は十分使えます。「ちょっと調べもの」ぐらいなら無料で事足ります。</p>
+
+      <h2>Perplexityの弱み</h2>
+
+      <h3>① 長文生成は苦手</h3>
+      <p>「記事を書いて」と頼むと、Web検索結果の要約的な回答になりがち。ゼロから創造的な長文を書くのは他のAI（Claude、ChatGPT）の方が得意。</p>
+
+      <h3>② 画像・動画生成はできない</h3>
+      <p>リサーチ特化なので、クリエイティブ系の生成機能はありません。</p>
+
+      <h3>③ キャラクターのある文体は苦手</h3>
+      <p>事実ベースの回答が得意な反面、「ブランド色のある文章」や「特定のトーン」での執筆は他のAIに譲ります。</p>
+
+      <h2>料金プラン</h2>
+
+      <table>
+        <thead>
+          <tr><th>プラン</th><th>月額</th><th>特徴</th></tr>
+        </thead>
+        <tbody>
+          <tr><td>Free</td><td>0円</td><td>基本検索、限定回数のProサーチ</td></tr>
+          <tr><td>Pro</td><td>$20</td><td>Proサーチ無制限、モデル選択、Deep Research、画像生成機能</td></tr>
+          <tr><td>Max</td><td>$200</td><td>Pro機能すべて + Comet Assistant + Perplexity Computer優先使用</td></tr>
+          <tr><td>Enterprise</td><td>要問合せ</td><td>組織向け、SSO、セキュリティ強化</td></tr>
+        </tbody>
+      </table>
+
+      <h2>得意なユースケース（副業視点）</h2>
+
+      <ul>
+        <li><strong>マーケットリサーチ</strong>：業界動向、競合分析、統計データ収集</li>
+        <li><strong>記事執筆の下調べ</strong>：ブログ、コラム、レポートの事実確認</li>
+        <li><strong>クライアント向け調査レポート</strong>：ソース付きでそのまま信頼性が担保</li>
+        <li><strong>論文・学術情報の調査</strong>：研究系の副業にも使える</li>
+        <li><strong>最新ニュースの追跡</strong>：特定テーマの最新情報を自動収集</li>
+        <li><strong>商品比較・レビュー情報の集約</strong>：EC系ライターに有効</li>
+      </ul>
+
+      <h2>こういう人におすすめ</h2>
+
+      <div class="highlight-box">
+        <h3>🎯 Perplexityが最適な人</h3>
+        <ul>
+          <li>リサーチ・分析系の副業をやりたい人</li>
+          <li>情報の正確性にこだわる人</li>
+          <li>クライアントにレポートを納品する仕事をしている人</li>
+          <li>最新トレンドを追う必要がある人</li>
+          <li>ハルシネーションを避けたい人</li>
+          <li>論文・学術情報を扱う人</li>
+        </ul>
+      </div>
+
+      <h2>他AIとの併用パターン</h2>
+
+      <p>Perplexityは単体で完結するというより、<strong>他のAIと組み合わせるのが最強</strong>です。プロの定番ワークフローがこちら：</p>
+
+      <div class="info-box success">
+        <div class="info-box-title">🔥 プロのリサーチワークフロー</div>
+        <ol>
+          <li><strong>Perplexity</strong>で事実・データを収集（ソース付き）</li>
+          <li><strong>Claude</strong>でその情報を元に論理的な記事を執筆</li>
+          <li><strong>ChatGPT</strong>でアイキャッチ画像を生成</li>
+          <li>完成した成果物を納品</li>
+        </ol>
+        <p>この3AI連携をマスターすれば、AI副業で上位1%に入れます。</p>
+      </div>
+
+      <h2>始め方ガイド</h2>
+
+      <ol>
+        <li><a href="https://perplexity.ai" target="_blank" rel="noopener">perplexity.ai</a> にアクセス</li>
+        <li>Googleアカウントで登録（30秒）</li>
+        <li>無料版で検索してみる</li>
+        <li>ソース付き回答の便利さを体感</li>
+        <li>リサーチ案件を受けるようになったら Pro（$20）にアップグレード</li>
+      </ol>
+
+      <p>次のレッスンでは、ここまで学んだ4つのAI（ChatGPT・Claude・Gemini・Perplexity）の<strong>使い分け早見表</strong>を作ります。「この場面ではどれを使うべきか」がひと目でわかる決定版です。</p>
+    </div>
+
+    <div class="lesson-nav">
+      <a href="2-3.html" class="prev">
+        <div class="lesson-nav-label">← Previous</div>
+        <div class="lesson-nav-title">2-3 Gemini 3.1 Pro</div>
+      </a>
+      <a href="2-5.html" class="next">
+        <div class="lesson-nav-label">Next →</div>
+        <div class="lesson-nav-title">2-5 使い分け早見表</div>
+      </a>
+    </div>
+  </article>
+</div>
+
+<footer class="site-footer">
+  <div class="container">
+    <p>AI Mastery 特典 — 株式会社エヌイチ 個別指導塾ご予約者限定</p>
+    <p>© 2026 株式会社エヌイチ All rights reserved.</p>
+  </div>
+</footer>
+<script src="../js/main.js"></script>
+</body>
+</html>

@@ -1,0 +1,207 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>8-1 AIツール組み合わせワークフロー | AI Mastery</title>
+<meta name="robots" content="noindex, nofollow">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&family=Noto+Sans+JP:wght@400;500;700;800&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="../css/style.css">
+<link rel="stylesheet" href="../css/animations.css">
+</head>
+<body>
+<div class="progress-bar"></div>
+<header class="site-header">
+  <div class="container">
+    <a href="../index.html" class="site-logo">株式会社エヌイチ × AI Mastery</a>
+    <nav class="site-nav">
+      <a href="../index.html">目次</a>
+      <a href="8-1.html" class="nav-cta">Part 8</a>
+    </nav>
+  </div>
+</header>
+
+<div class="lesson-layout">
+  <aside class="lesson-sidebar">
+    <div class="sidebar-title">Part 8: 応用編</div>
+    <ul class="sidebar-nav">
+      <li><a href="8-1.html" class="active">8-1 組み合わせワークフロー</a></li>
+      <li><a href="8-2.html">8-2 自動化の世界</a></li>
+      <li><a href="8-3.html">8-3 エージェント時代</a></li>
+      <li><a href="8-4.html">8-4 Claude Code / MCP</a></li>
+      <li><a href="8-5.html">8-5 コンテキストエンジニアリング応用</a></li>
+    </ul>
+    <div class="sidebar-title" style="margin-top: 1.5rem;">他のPart</div>
+    <ul class="sidebar-nav">
+      <li><a href="../part0/0-1.html">Part 0: はじめに</a></li>
+      <li><a href="../part1/1-1.html">Part 1: AIの現在地</a></li>
+      <li><a href="../part2/2-1.html">Part 2: AIツール比較</a></li>
+      <li><a href="../part3/3-1.html">Part 3: ツール図鑑</a></li>
+      <li><a href="../part4/4-1.html">Part 4: プロンプト基礎</a></li>
+      <li><a href="../part5/5-1.html">Part 5: 実践ワーク</a></li>
+      <li><a href="../part6/6-1.html">Part 6: 副業カタログ</a></li>
+      <li><a href="../part7/7-1.html">Part 7: 0→1ロードマップ</a></li>
+      <li><a href="../part9/9-1.html">Part 9: 個別指導塾活用</a></li>
+    </ul>
+  </aside>
+
+  <article class="lesson-content">
+    <div class="lesson-header">
+      <span class="lesson-number">Part 8 · Lesson 1</span>
+      <h1 class="lesson-title">AIツール組み合わせワークフロー実例</h1>
+      <div class="lesson-meta"><span>⏱ 約7分で読める</span><span>🚀 応用編</span></div>
+    </div>
+
+    <div class="lesson-body">
+      <p>Part 8では、基礎を超えた<strong>「一歩先の世界」</strong>を紹介します。1つのAIを使うのではなく、複数のAIやツールを組み合わせて、人間には不可能な速度・規模で仕事をこなす世界です。</p>
+
+      <h2>5つのプロ級ワークフロー実例</h2>
+
+      <h3>① ブログ記事の完全自動化ワークフロー</h3>
+
+      <pre>キーワード選定（Google Trends + Ahrefs）
+  ↓
+競合記事調査（Perplexity）
+  ↓
+記事構成作成（Claude）
+  ↓
+本文執筆（Claude Opus 4.6）
+  ↓
+ファクトチェック（Perplexityで各事実を確認)
+  ↓
+アイキャッチ画像生成（Midjourney）
+  ↓
+SEO最適化（Frase で検証)
+  ↓
+WordPress投稿（Zapier自動投稿）
+  ↓
+SNS拡散投稿（Buffer連携）</pre>
+
+      <p>この流れを組むと、<strong>1記事あたり2〜3時間 → 40分</strong>に短縮できます。</p>
+
+      <h3>② YouTube動画の制作ワークフロー</h3>
+
+      <pre>トピック選定（Perplexity）
+  ↓
+台本作成（Claude）
+  ↓
+ナレーション音声（ElevenLabs）
+  ↓
+動画素材生成（Runway Gen-4.5 or Veo 3.1）
+  ↓
+動画編集（CapCut + 生成素材の組み合わせ）
+  ↓
+サムネイル（Canva AI + Ideogram）
+  ↓
+タイトル・説明文（ChatGPT）
+  ↓
+YouTube投稿（自動スケジュール）</pre>
+
+      <p>顔出しなしYouTuber（ゆっくり実況含む）のプロは、この流れで<strong>1日1本の動画</strong>を量産しています。</p>
+
+      <h3>③ メルマガ運用の自動化</h3>
+
+      <pre>読者の属性分析（Google Sheets）
+  ↓
+トピック選定（Perplexity で最新トレンド)
+  ↓
+メルマガ本文作成（Claude）
+  ↓
+件名A/Bテスト案（ChatGPT）
+  ↓
+配信（ConvertKit等のメール配信サービス）
+  ↓
+開封率・クリック率の分析（Claude分析)
+  ↓
+次回メルマガへの反映</pre>
+
+      <h3>④ 競合分析レポートの自動生成</h3>
+
+      <pre>業界の主要企業リスト（Perplexity）
+  ↓
+各社の詳細調査（Perplexity × 複数回）
+  ↓
+データ集約（Google Sheets）
+  ↓
+NotebookLMに全資料をアップ
+  ↓
+NotebookLMで質疑応答しながらレポート化
+  ↓
+Claude で最終編集・整形
+  ↓
+Gamma でプレゼン資料化
+  ↓
+クライアントに納品</pre>
+
+      <h3>⑤ SNS運用の完全自動ワークフロー</h3>
+
+      <pre>クライアントのブランドガイド（Notion保管）
+  ↓
+月次のテーマカレンダー（Claude生成）
+  ↓
+各投稿の文章（Claude）
+  ↓
+投稿画像（Canva AI）
+  ↓
+ハッシュタグ最適化（ChatGPT）
+  ↓
+Buffer/Hootsuite に予約投稿
+  ↓
+月次分析レポート（Claude）</pre>
+
+      <h2>ワークフロー設計の原則</h2>
+
+      <h3>① 各工程で最適なAIを使う</h3>
+      <p>「1つのAIで全部やる」ではなく、<strong>各工程の適材適所</strong>。リサーチはPerplexity、執筆はClaude、画像はDALL-E等。</p>
+
+      <h3>② 人間の介入点を明確に</h3>
+      <p>「ここは人間がチェックする」というポイントを事前に設計。品質の担保と責任の所在を明確化。</p>
+
+      <h3>③ 再現性を高める</h3>
+      <p>ワークフローを文書化して、<strong>毎回同じ品質で再現</strong>できる状態に。これがプロの技。</p>
+
+      <h3>④ 徐々に自動化の範囲を拡大</h3>
+      <p>最初は手動でやりながら、「ここは自動化できそう」と思った箇所から徐々に自動化していく。</p>
+
+      <h2>あなた専用のワークフローを作る</h2>
+
+      <div class="highlight-box">
+        <h3>🎯 今日やってみよう</h3>
+        <p>あなたが今やっている仕事（本業でも副業でも）を、1つ選んで<strong>ワークフロー化</strong>してみましょう。</p>
+        <ol>
+          <li>作業を細かいステップに分解</li>
+          <li>各ステップで「AIに任せられるか」を検討</li>
+          <li>使うAIを決める</li>
+          <li>実際に試してみる</li>
+          <li>時間短縮効果を測定</li>
+        </ol>
+        <p>この1つのワークフローが、あなたの副業の<strong>"秘密兵器"</strong>になります。</p>
+      </div>
+
+      <p>次のレッスンは、<strong>自動化の世界の入り口</strong>。GAS、Zapier、Makeなど、AIと組み合わせて使う自動化ツールを紹介します。</p>
+    </div>
+
+    <div class="lesson-nav">
+      <a href="../part7/7-7.html" class="prev">
+        <div class="lesson-nav-label">← Previous</div>
+        <div class="lesson-nav-title">7-7 単価を上げる3戦略</div>
+      </a>
+      <a href="8-2.html" class="next">
+        <div class="lesson-nav-label">Next →</div>
+        <div class="lesson-nav-title">8-2 自動化の世界</div>
+      </a>
+    </div>
+  </article>
+</div>
+
+<footer class="site-footer">
+  <div class="container">
+    <p>AI Mastery 特典 — 株式会社エヌイチ 個別指導塾ご予約者限定</p>
+    <p>© 2026 株式会社エヌイチ All rights reserved.</p>
+  </div>
+</footer>
+<script src="../js/main.js"></script>
+</body>
+</html>

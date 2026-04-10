@@ -1,0 +1,209 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>2-2 Claude 4.6 徹底解説 | AI Mastery</title>
+<meta name="robots" content="noindex, nofollow">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&family=Noto+Sans+JP:wght@400;500;700;800&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="../css/style.css">
+<link rel="stylesheet" href="../css/animations.css">
+</head>
+<body>
+<div class="progress-bar"></div>
+<header class="site-header">
+  <div class="container">
+    <a href="../index.html" class="site-logo">株式会社エヌイチ × AI Mastery</a>
+    <nav class="site-nav">
+      <a href="../index.html">目次</a>
+      <a href="2-1.html" class="nav-cta">Part 2</a>
+    </nav>
+  </div>
+</header>
+
+<div class="lesson-layout">
+  <aside class="lesson-sidebar">
+    <div class="sidebar-title">Part 2: AIツール比較</div>
+    <ul class="sidebar-nav">
+      <li><a href="2-1.html">2-1 ChatGPT（GPT-5.4）</a></li>
+      <li><a href="2-2.html" class="active">2-2 Claude 4.6</a></li>
+      <li><a href="2-3.html">2-3 Gemini 3.1 Pro</a></li>
+      <li><a href="2-4.html">2-4 Perplexity</a></li>
+      <li><a href="2-5.html">2-5 使い分け早見表</a></li>
+      <li><a href="2-6.html">2-6 Claude Code</a></li>
+    </ul>
+    <div class="sidebar-title" style="margin-top: 1.5rem;">他のPart</div>
+    <ul class="sidebar-nav">
+      <li><a href="../part0/0-1.html">Part 0: はじめに</a></li>
+      <li><a href="../part1/1-1.html">Part 1: AIの現在地</a></li>
+      <li><a href="../part3/3-1.html">Part 3: ツール図鑑</a></li>
+      <li><a href="../part4/4-1.html">Part 4: プロンプト基礎</a></li>
+      <li><a href="../part5/5-1.html">Part 5: 実践ワーク</a></li>
+      <li><a href="../part6/6-1.html">Part 6: 副業カタログ</a></li>
+      <li><a href="../part7/7-1.html">Part 7: 0→1ロードマップ</a></li>
+      <li><a href="../part8/8-1.html">Part 8: 応用編</a></li>
+      <li><a href="../part9/9-1.html">Part 9: 個別指導塾活用</a></li>
+    </ul>
+  </aside>
+
+  <article class="lesson-content">
+    <div class="lesson-header">
+      <span class="lesson-number">Part 2 · Lesson 2</span>
+      <h1 class="lesson-title">Claude 4.6 — 静かに覇権を握りつつあるAI</h1>
+      <div class="lesson-meta"><span>⏱ 約12分で読める</span><span>🛠 AIツール比較</span></div>
+    </div>
+
+    <div class="lesson-body">
+      <p>ChatGPTが"知名度"で圧倒している一方、プロフェッショナルの間で<strong>「もう完全にClaudeがメイン」</strong>という声が急増しています。特にエンジニア、ライター、リサーチャーなど、文章・ロジックを扱う職種での支持が圧倒的です。</p>
+
+      <p>なぜClaudeがここまで評価されているのか。2026年2月にリリースされた最新モデル<strong>「Claude 4.6」</strong>を軸に、その理由を解説します。</p>
+
+      <h2>基本情報</h2>
+
+      <table>
+        <tbody>
+          <tr><td><strong>開発元</strong></td><td>Anthropic（アメリカ、元OpenAIメンバーが創業）</td></tr>
+          <tr><td><strong>URL</strong></td><td><a href="https://claude.com" target="_blank" rel="noopener">claude.com</a></td></tr>
+          <tr><td><strong>モデルラインナップ</strong></td><td>Opus 4.6 / Sonnet 4.6 / Haiku 4.5</td></tr>
+          <tr><td><strong>リリース</strong></td><td>Opus 4.6 = 2026年2月5日、Sonnet 4.6 = 2026年2月17日、Haiku 4.5 = 2025年10月</td></tr>
+          <tr><td><strong>コンテキスト長</strong></td><td>最大100万トークン（本1冊分）</td></tr>
+          <tr><td><strong>特徴</strong></td><td>論理性・長文処理・日本語の自然さ・安全性</td></tr>
+        </tbody>
+      </table>
+
+      <h2>Claudeの3つのモデル</h2>
+
+      <h3>🔴 Claude Opus 4.6（フラッグシップ）</h3>
+      <p>最上位モデル。<strong>2026年2月5日リリース</strong>。超難しいタスク、複雑な推論、長編ライティング、コード生成の最前線。「ゆっくりでもいいから、間違えずに完璧に」という用途に最適。</p>
+
+      <h3>🟡 Claude Sonnet 4.6（バランス型）</h3>
+      <p>一般的な業務で最もよく使われるモデル。<strong>2026年2月17日リリース</strong>。速度と品質のバランスが優秀で、日常的な仕事のほとんどはSonnetで完結します。コストパフォーマンスも良好。</p>
+
+      <h3>🟢 Claude Haiku 4.5（軽量・高速）</h3>
+      <p>最も軽量で高速。<strong>2025年10月リリース</strong>。簡単な質問対応、大量の処理、リアルタイム性が求められるシーンで活躍。4.5は前バージョンよりも小さいモデルで、より安価に使えます。</p>
+
+      <h2>Claudeの圧倒的な強み</h2>
+
+      <h3>① 長文処理能力が業界最強</h3>
+      <p>100万トークン対応で、<strong>本1冊分の文章を丸ごと読み込んで質疑応答</strong>ができます。しかも他社モデルと比べて、長文になっても精度が落ちにくい設計。論文、契約書、長編小説、大量の議事録などの分析で圧倒的な強みを発揮します。</p>
+
+      <h3>② 論理的思考能力</h3>
+      <p>Claudeは複雑な論理構造、矛盾の検出、段階的な推論が得意。<strong>「じっくり考える系のタスク」ではGPT-5.4と並ぶか、上回る</strong>評価を受けています。特にコーディング領域では業界最強との声多数。</p>
+
+      <h3>③ 日本語の自然さ</h3>
+      <p>「ChatGPTよりClaudeの日本語のほうが自然」という声がプロの書き手の間で増えています。特に：</p>
+      <ul>
+        <li>ビジネス敬語のニュアンス</li>
+        <li>文学的・感情的な表現</li>
+        <li>カジュアルな口語体</li>
+      </ul>
+      <p>これらの領域で、Claudeは翻訳調ではない"本物の日本語"を書いてくれます。</p>
+
+      <h3>④ 安全性・倫理性</h3>
+      <p>Anthropicは「AI Safety」を最重要視する会社。Claudeは有害・不適切な出力を避ける設計が他社より厳格です。ビジネス用途で「変な出力が来ないか心配」という場面で安心感があります。</p>
+
+      <h3>⑤ Projects機能</h3>
+      <p>Claude独自の機能。<strong>プロジェクトごとに資料をアップロードしておくと、Claudeがその資料を常に参照しながら回答</strong>してくれます。顧客ごとの案件管理、継続的な調査プロジェクトに超便利。</p>
+
+      <h3>⑥ Artifacts機能</h3>
+      <p>Claudeの出力を"別ウィンドウで表示"する機能。コード、HTML、ドキュメントなどを作ると、右側に独立したプレビューが開きます。反復修正がしやすく、作業効率が大幅に上がります。</p>
+
+      <h2>Claudeの弱み</h2>
+
+      <h3>① 画像生成はできない</h3>
+      <p>Claudeは画像生成機能を持っていません（2026年4月時点）。画像が必要な場合は、他のツール（DALL-E 3、Midjourney等）を別途使う必要があります。</p>
+
+      <h3>② エージェント機能はChatGPTに一歩遅れ</h3>
+      <p>コンピューター操作機能はClaude Codeというツールで提供されていますが、一般ユーザー向けのエージェント化はChatGPTの方が先行しています。</p>
+
+      <h3>③ 知名度の差</h3>
+      <p>純粋な性能差ではなく"客観的な状況"ですが、ChatGPTと比べて周辺コミュニティや情報量が少なめ。ただし2026年に入ってから急速にキャッチアップ中。</p>
+
+      <h2>料金プラン</h2>
+
+      <table>
+        <thead>
+          <tr><th>プラン</th><th>月額</th><th>特徴</th></tr>
+        </thead>
+        <tbody>
+          <tr><td>Free</td><td>0円</td><td>Claude Sonnet 4.6、回数制限あり</td></tr>
+          <tr><td>Pro</td><td>$20</td><td>Opus 4.6使用可、Projects機能、回数大幅増</td></tr>
+          <tr><td>Max 5x</td><td>$100</td><td>Proの約5倍の使用量、優先アクセス</td></tr>
+          <tr><td>Max 20x</td><td>$200</td><td>Proの約20倍の使用量、プロフェッショナル向け</td></tr>
+          <tr><td>Team</td><td>$25〜/ユーザー</td><td>チーム共有機能付き</td></tr>
+        </tbody>
+      </table>
+
+      <div class="info-box success">
+        <div class="info-box-title">💡 どのプランがいいか</div>
+        <p>副業スタートなら<strong>Pro（$20）</strong>で十分。記事を大量に書く、Claude Codeを本格的に使うなら<strong>Max 5x（$100）</strong>。エンジニアリングでフル活用する人は<strong>Max 20x（$200）</strong>へ。</p>
+      </div>
+
+      <h2>得意なユースケース（副業視点）</h2>
+
+      <ul>
+        <li><strong>ブログ記事・コラム執筆</strong>：2000〜5000字の長文でも安定した品質</li>
+        <li><strong>資料読み込み → 要約・分析</strong>：PDFを渡してポイント抽出</li>
+        <li><strong>契約書・法律文書のチェック</strong>：長文 + 論理性が必要な用途</li>
+        <li><strong>コード生成・レビュー</strong>：Claude Codeと組み合わせて最強</li>
+        <li><strong>英日・日英翻訳</strong>：自然さで他を圧倒</li>
+        <li><strong>クライアントごとのナレッジ管理</strong>：Projects機能で整理</li>
+      </ul>
+
+      <h2>こういう人におすすめ</h2>
+
+      <div class="highlight-box">
+        <h3>🎯 Claudeが最適な人</h3>
+        <ul>
+          <li>文章の品質にこだわるライター</li>
+          <li>長文の資料を扱う人（論文、契約書、議事録等）</li>
+          <li>論理的・段階的な思考が必要な人</li>
+          <li>コード生成を本気で使いたい人</li>
+          <li>日本語の自然さを重視する人</li>
+          <li>プロジェクトごとに情報を整理して使いたい人</li>
+        </ul>
+      </div>
+
+      <h2>始め方ガイド</h2>
+
+      <ol>
+        <li><a href="https://claude.com" target="_blank" rel="noopener">claude.com</a> にアクセス</li>
+        <li>Googleアカウントまたはメアドで登録（2分）</li>
+        <li>無料版で Sonnet 4.6 を試す</li>
+        <li>Opus 4.6 を試したくなったら Pro（$20）にアップグレード</li>
+        <li>Projects 機能で案件ごとにフォルダを作る</li>
+        <li>慣れてきたら Claude Code で開発系の副業にも進出</li>
+      </ol>
+
+      <div class="info-box">
+        <div class="info-box-title">📌 ChatGPT と Claude、結局どっち？</div>
+        <p><strong>両方使う</strong>のが正解です。無料版なら両方登録しておくのが鉄則。「文章の質重視ならClaude、画像も同時に扱うならChatGPT」と使い分けるのがプロのやり方。月額$20 × 2 = $40で両方Proにしても、投資対効果は抜群です。</p>
+      </div>
+
+      <p>次のレッスンでは、<strong>Google Gemini 3.1 Pro</strong>を解説します。Googleの巨大なエコシステムとの連携で、他にはない強みを持つAIです。</p>
+    </div>
+
+    <div class="lesson-nav">
+      <a href="2-1.html" class="prev">
+        <div class="lesson-nav-label">← Previous</div>
+        <div class="lesson-nav-title">2-1 ChatGPT（GPT-5.4）</div>
+      </a>
+      <a href="2-3.html" class="next">
+        <div class="lesson-nav-label">Next →</div>
+        <div class="lesson-nav-title">2-3 Gemini 3.1 Pro</div>
+      </a>
+    </div>
+  </article>
+</div>
+
+<footer class="site-footer">
+  <div class="container">
+    <p>AI Mastery 特典 — 株式会社エヌイチ 個別指導塾ご予約者限定</p>
+    <p>© 2026 株式会社エヌイチ All rights reserved.</p>
+  </div>
+</footer>
+<script src="../js/main.js"></script>
+</body>
+</html>

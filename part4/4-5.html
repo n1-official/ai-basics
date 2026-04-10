@@ -1,0 +1,189 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>4-5 コンテキストエンジニアリング | AI Mastery</title>
+<meta name="robots" content="noindex, nofollow">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&family=Noto+Sans+JP:wght@400;500;700;800&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="../css/style.css">
+<link rel="stylesheet" href="../css/animations.css">
+</head>
+<body>
+<div class="progress-bar"></div>
+<header class="site-header">
+  <div class="container">
+    <a href="../index.html" class="site-logo">株式会社エヌイチ × AI Mastery</a>
+    <nav class="site-nav">
+      <a href="../index.html">目次</a>
+      <a href="4-1.html" class="nav-cta">Part 4</a>
+    </nav>
+  </div>
+</header>
+
+<div class="lesson-layout">
+  <aside class="lesson-sidebar">
+    <div class="sidebar-title">Part 4: プロンプト基礎</div>
+    <ul class="sidebar-nav">
+      <li><a href="4-1.html">4-1 プロンプトとは</a></li>
+      <li><a href="4-2.html">4-2 6要素の型</a></li>
+      <li><a href="4-3.html">4-3 Zero/Few-Shot</a></li>
+      <li><a href="4-4.html">4-4 AIとの対話術</a></li>
+      <li><a href="4-5.html" class="active">4-5 コンテキストエンジニアリング</a></li>
+      <li><a href="4-6.html">4-6 自分専用プロンプト</a></li>
+      <li><a href="4-7.html">4-7 やってはいけない3つ</a></li>
+    </ul>
+    <div class="sidebar-title" style="margin-top: 1.5rem;">他のPart</div>
+    <ul class="sidebar-nav">
+      <li><a href="../part0/0-1.html">Part 0: はじめに</a></li>
+      <li><a href="../part1/1-1.html">Part 1: AIの現在地</a></li>
+      <li><a href="../part2/2-1.html">Part 2: AIツール比較</a></li>
+      <li><a href="../part3/3-1.html">Part 3: ツール図鑑</a></li>
+      <li><a href="../part5/5-1.html">Part 5: 実践ワーク</a></li>
+      <li><a href="../part6/6-1.html">Part 6: 副業カタログ</a></li>
+      <li><a href="../part7/7-1.html">Part 7: 0→1ロードマップ</a></li>
+      <li><a href="../part8/8-1.html">Part 8: 応用編</a></li>
+      <li><a href="../part9/9-1.html">Part 9: 個別指導塾活用</a></li>
+    </ul>
+  </aside>
+
+  <article class="lesson-content">
+    <div class="lesson-header">
+      <span class="lesson-number">Part 4 · Lesson 5</span>
+      <h1 class="lesson-title">コンテキストエンジニアリング — 2026年の新潮流</h1>
+      <div class="lesson-meta"><span>⏱ 約7分で読める</span><span>⚡ プロンプト基礎</span></div>
+    </div>
+
+    <div class="lesson-body">
+      <p>2025年後半から、AI業界では<strong>「コンテキストエンジニアリング（Context Engineering）」</strong>という新しい概念が急速に広がりました。これは従来の「プロンプトエンジニアリング」の次のステージとして位置付けられています。</p>
+
+      <h2>プロンプトエンジニアリングとの違い</h2>
+
+      <table>
+        <thead>
+          <tr><th></th><th>プロンプトエンジニアリング</th><th>コンテキストエンジニアリング</th></tr>
+        </thead>
+        <tbody>
+          <tr><td>焦点</td><td>1回の指示文を磨く</td><td>AIの"作業環境"全体を設計する</td></tr>
+          <tr><td>扱う対象</td><td>入力プロンプトの文言</td><td>プロンプト + 参考資料 + 過去の会話 + ツール</td></tr>
+          <tr><td>目指すもの</td><td>良い1回の回答</td><td>継続的に高品質な回答</td></tr>
+        </tbody>
+      </table>
+
+      <h2>コンテキストとは？</h2>
+
+      <p>コンテキストとは、<strong>AIが回答を生成するときに参照するすべての情報</strong>です。具体的には：</p>
+
+      <ul>
+        <li><strong>プロンプト</strong>：あなたが書いた指示文</li>
+        <li><strong>システムプロンプト</strong>：AIの基本設定（「あなたは〇〇です」）</li>
+        <li><strong>過去の会話履歴</strong>：これまでのやり取り</li>
+        <li><strong>添付ファイル</strong>：PDFや画像、テキストファイル</li>
+        <li><strong>参考資料</strong>：Projects機能などで常時参照する資料</li>
+        <li><strong>ツールの結果</strong>：Web検索結果、コード実行結果など</li>
+      </ul>
+
+      <p>これら全てが"コンテキスト"。コンテキストを設計することが、コンテキストエンジニアリングです。</p>
+
+      <h2>なぜ今、コンテキストエンジニアリングなのか</h2>
+
+      <h3>① AIのコンテキストウィンドウが巨大化</h3>
+      <p>2026年のモデルは100万〜200万トークン対応。<strong>本1冊分以上の情報</strong>を一度に扱えます。これだけの情報量を適切に管理する技術が必要になりました。</p>
+
+      <h3>② エージェント化の進展</h3>
+      <p>AIが長期的なタスクを自律的にこなすようになると、<strong>「どの情報をAIに渡し続けるか」</strong>がパフォーマンスを決める大きな要素になります。</p>
+
+      <h3>③ プロンプト単体の限界</h3>
+      <p>どれだけ良いプロンプトを書いても、<strong>AIに必要な情報が不足していれば良い回答は出ません</strong>。「プロンプトより情報」が大事になってきたのです。</p>
+
+      <h2>コンテキストエンジニアリングの実践テクニック</h2>
+
+      <h3>① Projects機能の活用（Claude）</h3>
+      <p>Claudeの<strong>Projects機能</strong>は、コンテキストエンジニアリングの最も身近な実装例です。</p>
+
+      <p>使い方：</p>
+      <ol>
+        <li>案件ごとに「プロジェクト」を作る</li>
+        <li>その案件に関する資料（参考記事、過去の納品物、クライアント情報等）をアップロード</li>
+        <li>プロジェクト内で会話するだけで、AIは常にその資料を参照</li>
+      </ol>
+
+      <p>これを使うと、「前に話した内容を覚えている」「クライアントの特性に合わせた回答」が可能になります。</p>
+
+      <h3>② カスタムGPT（ChatGPT）の活用</h3>
+      <p>ChatGPTの<strong>カスタムGPT</strong>も同じ発想。特定用途のGPTを作り、そこに指示と資料を事前にセット。</p>
+
+      <h3>③ 参考資料を"必ず先頭に貼る"</h3>
+      <p>長文を扱うプロンプトでは、AIは文章の冒頭と末尾を重視する傾向があります。<strong>重要な資料や指示は必ず先頭に配置</strong>してください。</p>
+
+      <h3>④ "使わない情報"を削る</h3>
+      <p>コンテキストを詰め込みすぎると、AIの注意が分散します。<strong>タスクに関係ない情報は削る</strong>。これもコンテキスト設計の重要な技です。</p>
+
+      <h3>⑤ タスクに応じて会話を切り分ける</h3>
+      <p>同じAIでも、タスクが変わったら会話を新しく始める方が良い。古い会話を引きずると、混乱の原因になります。</p>
+
+      <h2>実例：ブログライターの1週間</h2>
+
+      <p>コンテキストエンジニアリングを実践しているブログライターの例を見てみましょう。</p>
+
+      <div class="info-box">
+        <div class="info-box-title">📋 実例</div>
+        <p><strong>ステップ1</strong>：Claudeで「A社ブログ案件」というProjectを作成</p>
+        <p><strong>ステップ2</strong>：以下をアップロード：</p>
+        <ul>
+          <li>A社の会社概要・ブランドガイドライン（PDF）</li>
+          <li>過去に書いた記事5本（参考文体として）</li>
+          <li>A社の競合分析レポート</li>
+          <li>ターゲット読者のペルソナ資料</li>
+        </ul>
+        <p><strong>ステップ3</strong>：プロジェクトの指示欄に「A社のブランドに合わせたトーンで、ペルソナに刺さる記事を書く」と設定</p>
+        <p><strong>ステップ4</strong>：以降、「今週の記事テーマは〇〇」と言うだけで、完璧にA社のスタイルに合わせた記事が生成される</p>
+      </div>
+
+      <p>プロンプトを毎回長々と書く必要がありません。<strong>一度コンテキストを設計すれば、その後はシンプルな指示で高品質な結果</strong>が得られます。</p>
+
+      <h2>副業レベルでの活かし方</h2>
+
+      <p>副業初心者でも、以下の3つだけで十分効果があります：</p>
+
+      <ol>
+        <li><strong>Claude Projectsで案件ごとにフォルダを作る</strong>（月$20のClaude Pro必要）</li>
+        <li><strong>案件の資料・過去の成果物を全部アップロード</strong>しておく</li>
+        <li><strong>その中で会話するだけ</strong>で、プロンプトは短くてOK</li>
+      </ol>
+
+      <p>これだけで、あなたの作業効率は劇的に上がります。</p>
+
+      <div class="highlight-box">
+        <h3>💎 覚えておいてほしいこと</h3>
+        <p>2026年以降、AI副業のプロは<strong>「プロンプトを書く人」ではなく「コンテキストを設計する人」</strong>です。</p>
+        <p>プロンプトは磨くべきスキルですが、<strong>コンテキスト設計はそれ以上に重要</strong>。「AIに何を見せて作業させるか」をデザインできる人が、次世代の勝ち組になります。</p>
+      </div>
+
+      <p>次のレッスンは、<strong>再現性の高い"自分専用プロンプト"の作り方</strong>。毎回ゼロから書くのではなく、テンプレート化して再利用する技術を学びます。</p>
+    </div>
+
+    <div class="lesson-nav">
+      <a href="4-4.html" class="prev">
+        <div class="lesson-nav-label">← Previous</div>
+        <div class="lesson-nav-title">4-4 AIとの対話術</div>
+      </a>
+      <a href="4-6.html" class="next">
+        <div class="lesson-nav-label">Next →</div>
+        <div class="lesson-nav-title">4-6 自分専用プロンプト</div>
+      </a>
+    </div>
+  </article>
+</div>
+
+<footer class="site-footer">
+  <div class="container">
+    <p>AI Mastery 特典 — 株式会社エヌイチ 個別指導塾ご予約者限定</p>
+    <p>© 2026 株式会社エヌイチ All rights reserved.</p>
+  </div>
+</footer>
+<script src="../js/main.js"></script>
+</body>
+</html>

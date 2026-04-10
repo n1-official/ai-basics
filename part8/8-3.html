@@ -1,0 +1,187 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>8-3 エージェント時代の到来 | AI Mastery</title>
+<meta name="robots" content="noindex, nofollow">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&family=Noto+Sans+JP:wght@400;500;700;800&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="../css/style.css">
+<link rel="stylesheet" href="../css/animations.css">
+</head>
+<body>
+<div class="progress-bar"></div>
+<header class="site-header">
+  <div class="container">
+    <a href="../index.html" class="site-logo">株式会社エヌイチ × AI Mastery</a>
+    <nav class="site-nav">
+      <a href="../index.html">目次</a>
+      <a href="8-1.html" class="nav-cta">Part 8</a>
+    </nav>
+  </div>
+</header>
+
+<div class="lesson-layout">
+  <aside class="lesson-sidebar">
+    <div class="sidebar-title">Part 8: 応用編</div>
+    <ul class="sidebar-nav">
+      <li><a href="8-1.html">8-1 組み合わせワークフロー</a></li>
+      <li><a href="8-2.html">8-2 自動化の世界</a></li>
+      <li><a href="8-3.html" class="active">8-3 エージェント時代</a></li>
+      <li><a href="8-4.html">8-4 Claude Code / MCP</a></li>
+      <li><a href="8-5.html">8-5 コンテキストエンジニアリング応用</a></li>
+    </ul>
+    <div class="sidebar-title" style="margin-top: 1.5rem;">他のPart</div>
+    <ul class="sidebar-nav">
+      <li><a href="../part0/0-1.html">Part 0: はじめに</a></li>
+      <li><a href="../part1/1-1.html">Part 1: AIの現在地</a></li>
+      <li><a href="../part2/2-1.html">Part 2: AIツール比較</a></li>
+      <li><a href="../part3/3-1.html">Part 3: ツール図鑑</a></li>
+      <li><a href="../part4/4-1.html">Part 4: プロンプト基礎</a></li>
+      <li><a href="../part5/5-1.html">Part 5: 実践ワーク</a></li>
+      <li><a href="../part6/6-1.html">Part 6: 副業カタログ</a></li>
+      <li><a href="../part7/7-1.html">Part 7: 0→1ロードマップ</a></li>
+      <li><a href="../part9/9-1.html">Part 9: 個別指導塾活用</a></li>
+    </ul>
+  </aside>
+
+  <article class="lesson-content">
+    <div class="lesson-header">
+      <span class="lesson-number">Part 8 · Lesson 3</span>
+      <h1 class="lesson-title">エージェント時代の到来 — AIが自分で動く未来</h1>
+      <div class="lesson-meta"><span>⏱ 約6分で読める</span><span>🚀 応用編</span></div>
+    </div>
+
+    <div class="lesson-body">
+      <p>2026年、AI業界の最大のキーワードは<strong>「エージェント化」</strong>です。単に質問に答えるAIから、<strong>自律的に行動するAI</strong>への進化が加速しています。</p>
+
+      <h2>エージェントとは</h2>
+
+      <p><strong>AIエージェント</strong>とは、人間の細かい指示なしに、<strong>目的を与えれば自分で考えて行動する</strong>AIのことです。</p>
+
+      <h3>従来のAIとの違い</h3>
+
+      <table>
+        <thead>
+          <tr><th></th><th>従来のAI</th><th>AIエージェント</th></tr>
+        </thead>
+        <tbody>
+          <tr><td>入力</td><td>具体的な指示</td><td>抽象的な目的</td></tr>
+          <tr><td>処理</td><td>1回の質問→1回の回答</td><td>複数ステップを自律実行</td></tr>
+          <tr><td>ツール</td><td>使わない</td><td>Webブラウザ、コード実行等を使う</td></tr>
+          <tr><td>時間</td><td>数秒</td><td>数分〜数時間〜数日</td></tr>
+        </tbody>
+      </table>
+
+      <h3>具体例</h3>
+
+      <pre>【従来のAI】
+ユーザー：「東京の人気レストランを教えて」
+AI：「〇〇、△△、××」と回答して終わり
+
+【AIエージェント】
+ユーザー：「明日の夜、3人で、渋谷で、予算1万円以内で、イタリアンのレストラン予約して」
+AI：
+1. Googleで検索してレストランを探す
+2. 営業時間を確認
+3. 口コミを読む
+4. 最適な店を選ぶ
+5. 予約サイトにアクセス
+6. 予約フォームを入力
+7. 予約完了
+8. ユーザーに報告</pre>
+
+      <p>これが<strong>エージェント</strong>の世界です。</p>
+
+      <h2>2026年現在の主要エージェント</h2>
+
+      <h3>① ChatGPT Agent</h3>
+      <p>GPT-5.4に搭載された、コンピューター操作機能。ブラウザを自動操作して、リサーチ・購入・予約などを実行。</p>
+
+      <h3>② Claude Code</h3>
+      <p>Anthropic のエージェント型コーディングツール。コードを書き、テストを実行し、修正まで自律的に行う（Part 2-6参照）。</p>
+
+      <h3>③ Perplexity Computer</h3>
+      <p>2026年2月にリリース。マーケットリサーチや分析を自律的に実行し、レポート化まで完結。</p>
+
+      <h3>④ Comet by Perplexity</h3>
+      <p>AI内蔵ブラウザ。Webを見ながらAIが横でサポートする新しい体験。</p>
+
+      <h3>⑤ Gemini Agent</h3>
+      <p>Google Workspace に統合されたエージェント機能。メール対応、資料作成、スケジュール調整を自動化。</p>
+
+      <h2>エージェント時代の働き方</h2>
+
+      <h3>仕事は"依頼→実行"から"目的→結果"へ</h3>
+
+      <p>今までは、人間が細かい指示を出して、AIが実行していました。これからは、<strong>人間が目的を設定するだけで、AIが勝手に最適な方法を見つけて実行</strong>します。</p>
+
+      <p>例：「このクライアントの売上を来月10%伸ばす施策を考えて実行して」</p>
+
+      <p>こう頼めば、AIエージェントが：</p>
+      <ul>
+        <li>現状の売上データを分析</li>
+        <li>改善ポイントを特定</li>
+        <li>施策案を複数提案</li>
+        <li>優先順位を決定</li>
+        <li>実行計画を策定</li>
+        <li>必要な作業を自動実行</li>
+      </ul>
+
+      <p>を、人間の介入なしでやる時代がすでに始まっています。</p>
+
+      <h2>副業への影響</h2>
+
+      <div class="info-box">
+        <div class="info-box-title">💭 将来を正しく見る</div>
+        <p>エージェント時代が来ると、<strong>「作業だけの副業」は消滅</strong>していきます。AIが全部自律実行するからです。</p>
+        <p>生き残るのは、<strong>「AIエージェントを設計・管理・監督できる人」</strong>です。つまり：</p>
+        <ul>
+          <li>ビジネスの目的を定義できる</li>
+          <li>エージェントに適切な目的を与えられる</li>
+          <li>結果を評価・改善できる</li>
+          <li>責任を取れる</li>
+        </ul>
+        <p>これらの"人間ならではの能力"が、ますます重要になっていきます。</p>
+      </div>
+
+      <h2>エージェントとうまく付き合うために</h2>
+
+      <ol>
+        <li><strong>基本的な知識をつける</strong>：AIの基礎はPart 1〜4で学べます</li>
+        <li><strong>目的思考を鍛える</strong>：「何をして欲しいか」ではなく「何を達成したいか」で考える</li>
+        <li><strong>監督する力</strong>：エージェントの動きをチェックし、軌道修正できる</li>
+        <li><strong>倫理観</strong>：エージェントが勝手に変なことをしないよう監督する</li>
+      </ol>
+
+      <h2>まだ完全ではないけれど</h2>
+
+      <p>2026年時点でのエージェントはまだ<strong>発展途上</strong>です。完璧ではありません。でも、この数年で急速に進化しているので、<strong>今からキャッチアップしておくこと</strong>が、将来の差別化につながります。</p>
+
+      <p>次のレッスンでは、エンジニアリング領域で最先端の<strong>Claude Code / Cursor / MCP</strong>を紹介します。</p>
+    </div>
+
+    <div class="lesson-nav">
+      <a href="8-2.html" class="prev">
+        <div class="lesson-nav-label">← Previous</div>
+        <div class="lesson-nav-title">8-2 自動化の世界</div>
+      </a>
+      <a href="8-4.html" class="next">
+        <div class="lesson-nav-label">Next →</div>
+        <div class="lesson-nav-title">8-4 Claude Code / MCP</div>
+      </a>
+    </div>
+  </article>
+</div>
+
+<footer class="site-footer">
+  <div class="container">
+    <p>AI Mastery 特典 — 株式会社エヌイチ 個別指導塾ご予約者限定</p>
+    <p>© 2026 株式会社エヌイチ All rights reserved.</p>
+  </div>
+</footer>
+<script src="../js/main.js"></script>
+</body>
+</html>

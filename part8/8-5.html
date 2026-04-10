@@ -1,0 +1,184 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>8-5 コンテキストエンジニアリング応用編 | AI Mastery</title>
+<meta name="robots" content="noindex, nofollow">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&family=Noto+Sans+JP:wght@400;500;700;800&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="../css/style.css">
+<link rel="stylesheet" href="../css/animations.css">
+</head>
+<body>
+<div class="progress-bar"></div>
+<header class="site-header">
+  <div class="container">
+    <a href="../index.html" class="site-logo">株式会社エヌイチ × AI Mastery</a>
+    <nav class="site-nav">
+      <a href="../index.html">目次</a>
+      <a href="8-1.html" class="nav-cta">Part 8</a>
+    </nav>
+  </div>
+</header>
+
+<div class="lesson-layout">
+  <aside class="lesson-sidebar">
+    <div class="sidebar-title">Part 8: 応用編</div>
+    <ul class="sidebar-nav">
+      <li><a href="8-1.html">8-1 組み合わせワークフロー</a></li>
+      <li><a href="8-2.html">8-2 自動化の世界</a></li>
+      <li><a href="8-3.html">8-3 エージェント時代</a></li>
+      <li><a href="8-4.html">8-4 Claude Code / MCP</a></li>
+      <li><a href="8-5.html" class="active">8-5 コンテキストエンジニアリング応用</a></li>
+    </ul>
+    <div class="sidebar-title" style="margin-top: 1.5rem;">他のPart</div>
+    <ul class="sidebar-nav">
+      <li><a href="../part0/0-1.html">Part 0: はじめに</a></li>
+      <li><a href="../part1/1-1.html">Part 1: AIの現在地</a></li>
+      <li><a href="../part2/2-1.html">Part 2: AIツール比較</a></li>
+      <li><a href="../part3/3-1.html">Part 3: ツール図鑑</a></li>
+      <li><a href="../part4/4-1.html">Part 4: プロンプト基礎</a></li>
+      <li><a href="../part5/5-1.html">Part 5: 実践ワーク</a></li>
+      <li><a href="../part6/6-1.html">Part 6: 副業カタログ</a></li>
+      <li><a href="../part7/7-1.html">Part 7: 0→1ロードマップ</a></li>
+      <li><a href="../part9/9-1.html">Part 9: 個別指導塾活用</a></li>
+    </ul>
+  </aside>
+
+  <article class="lesson-content">
+    <div class="lesson-header">
+      <span class="lesson-number">Part 8 · Lesson 5</span>
+      <h1 class="lesson-title">コンテキストエンジニアリング応用編</h1>
+      <div class="lesson-meta"><span>⏱ 約6分で読める</span><span>🚀 応用編</span></div>
+    </div>
+
+    <div class="lesson-body">
+      <p>Part 4-5 で「コンテキストエンジニアリング」の基礎を学びました。ここでは、その応用編として、実際のプロが使っているテクニックをご紹介します。</p>
+
+      <h2>応用テクニック1：階層化コンテキスト</h2>
+
+      <p>コンテキストを<strong>階層構造</strong>で設計します。</p>
+
+      <pre>Level 1: グローバル（全案件共通）
+ ├── あなたの基本スタイル
+ └── NG事項
+
+Level 2: クライアント（案件ごと)
+ ├── クライアントの業種
+ ├── ブランドガイドライン
+ └── 過去の納品物
+
+Level 3: タスク（個別の依頼）
+ ├── 具体的な指示
+ └── 期限・制約</pre>
+
+      <p>Claude Projectsなら、Level 1と2をProjectの指示欄に固定し、Level 3だけを毎回のチャットで指定します。</p>
+
+      <h2>応用テクニック2：RAG（Retrieval-Augmented Generation)</h2>
+
+      <p><strong>RAG</strong>は「検索増強生成」と呼ばれる技術。AIが回答する際に、<strong>外部の資料をリアルタイムで参照</strong>する仕組みです。</p>
+
+      <h3>仕組み</h3>
+      <ol>
+        <li>質問が来る</li>
+        <li>関連する資料を検索（ベクトル検索という技術)</li>
+        <li>見つかった資料をAIに渡す</li>
+        <li>AIがその資料を元に回答</li>
+      </ol>
+
+      <h3>副業での応用</h3>
+
+      <p>クライアントの過去の成果物・ブランドガイド・FAQを一括してベクトルデータベース化しておけば、<strong>常に最新の資料を元に回答する"AI家庭教師"</strong>が作れます。</p>
+
+      <p>ツール例：</p>
+      <ul>
+        <li><strong>NotebookLM</strong>：簡易RAG（資料を与えるだけでOK）</li>
+        <li><strong>Claude Projects</strong>：手軽なRAG環境</li>
+        <li><strong>Pinecone</strong>, <strong>Weaviate</strong>（本格的ベクトルDB）</li>
+      </ul>
+
+      <h2>応用テクニック3：セッション管理</h2>
+
+      <p>長い会話では、AIが前の文脈を忘れ始めます。これを防ぐために<strong>セッション管理</strong>をします。</p>
+
+      <h3>実践例</h3>
+
+      <ul>
+        <li><strong>定期サマリー</strong>：会話が長くなったら「ここまでの要約を作って」と頼む</li>
+        <li><strong>重要情報の再投入</strong>：大事な情報は繰り返し渡す</li>
+        <li><strong>別セッション分け</strong>：タスクが変わったら新しい会話を始める</li>
+        <li><strong>外部保存</strong>：重要なやり取りはNotionに移動</li>
+      </ul>
+
+      <h2>応用テクニック4：プロンプトチェーン</h2>
+
+      <p>複雑なタスクを、<strong>複数の小さなプロンプトに分解</strong>して連鎖させる手法です。</p>
+
+      <h3>例：記事の執筆</h3>
+
+      <pre>Step 1：リサーチ → 集めた情報をメモ
+Step 2：構成案作成 → 構成を確定
+Step 3：各見出しの執筆 → 各見出しで個別にプロンプト
+Step 4：結論の執筆 → 個別プロンプト
+Step 5：全体の調整 → 最後にまとめる</pre>
+
+      <p>1回のプロンプトで「全部書いて」と頼むより、<strong>段階的に進めた方が品質が圧倒的に高くなります</strong>。</p>
+
+      <h2>応用テクニック5：ツール連携コンテキスト</h2>
+
+      <p>AIに"使える道具"を与えることで、コンテキストを拡張します。</p>
+
+      <h3>例：ChatGPT のカスタムGPT</h3>
+
+      <ul>
+        <li>Web検索ツール</li>
+        <li>計算ツール</li>
+        <li>コード実行ツール</li>
+        <li>Google Drive接続</li>
+        <li>カスタムAPI</li>
+      </ul>
+
+      <p>これらを組み合わせると、<strong>あなた専用のAIアシスタント</strong>が作れます。副業で毎回使うワークフロー専用のGPTを作っておけば、作業効率が激増します。</p>
+
+      <h2>Part 8のまとめ</h2>
+
+      <div class="highlight-box">
+        <h3>🎓 Part 8で学んだこと</h3>
+        <ul>
+          <li><strong>5つのプロ級ワークフロー</strong>：ブログ、動画、メルマガ、分析、SNS</li>
+          <li><strong>自動化ツール</strong>：Zapier、Make、GAS</li>
+          <li><strong>エージェント時代</strong>：AIが自律的に動く未来</li>
+          <li><strong>Claude Code / Cursor / MCP</strong>：エンジニアリング最前線</li>
+          <li><strong>コンテキストエンジニアリング応用</strong>：階層化、RAG、チェーン等</li>
+        </ul>
+      </div>
+
+      <p>ここまで来たあなたは、もう<strong>「AIに詳しい人」</strong>です。副業だけでなく、本業でも、生活でも、AIを使いこなせる。そんな地点に到達しています。</p>
+
+      <p>最後はPart 9。<strong>個別指導塾を最大活用する</strong>ための準備レッスンです。ここまで学んだことを、1on1の時間にどう活かすか。それをお伝えします。</p>
+    </div>
+
+    <div class="lesson-nav">
+      <a href="8-4.html" class="prev">
+        <div class="lesson-nav-label">← Previous</div>
+        <div class="lesson-nav-title">8-4 Claude Code / MCP</div>
+      </a>
+      <a href="../part9/9-1.html" class="next">
+        <div class="lesson-nav-label">Next →</div>
+        <div class="lesson-nav-title">9-1 受講前の準備シート</div>
+      </a>
+    </div>
+  </article>
+</div>
+
+<footer class="site-footer">
+  <div class="container">
+    <p>AI Mastery 特典 — 株式会社エヌイチ 個別指導塾ご予約者限定</p>
+    <p>© 2026 株式会社エヌイチ All rights reserved.</p>
+  </div>
+</footer>
+<script src="../js/main.js"></script>
+</body>
+</html>

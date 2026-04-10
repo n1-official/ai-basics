@@ -1,0 +1,167 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>8-4 Claude Code / Cursor / MCP | AI Mastery</title>
+<meta name="robots" content="noindex, nofollow">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&family=Noto+Sans+JP:wght@400;500;700;800&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="../css/style.css">
+<link rel="stylesheet" href="../css/animations.css">
+</head>
+<body>
+<div class="progress-bar"></div>
+<header class="site-header">
+  <div class="container">
+    <a href="../index.html" class="site-logo">株式会社エヌイチ × AI Mastery</a>
+    <nav class="site-nav">
+      <a href="../index.html">目次</a>
+      <a href="8-1.html" class="nav-cta">Part 8</a>
+    </nav>
+  </div>
+</header>
+
+<div class="lesson-layout">
+  <aside class="lesson-sidebar">
+    <div class="sidebar-title">Part 8: 応用編</div>
+    <ul class="sidebar-nav">
+      <li><a href="8-1.html">8-1 組み合わせワークフロー</a></li>
+      <li><a href="8-2.html">8-2 自動化の世界</a></li>
+      <li><a href="8-3.html">8-3 エージェント時代</a></li>
+      <li><a href="8-4.html" class="active">8-4 Claude Code / MCP</a></li>
+      <li><a href="8-5.html">8-5 コンテキストエンジニアリング応用</a></li>
+    </ul>
+    <div class="sidebar-title" style="margin-top: 1.5rem;">他のPart</div>
+    <ul class="sidebar-nav">
+      <li><a href="../part0/0-1.html">Part 0: はじめに</a></li>
+      <li><a href="../part1/1-1.html">Part 1: AIの現在地</a></li>
+      <li><a href="../part2/2-1.html">Part 2: AIツール比較</a></li>
+      <li><a href="../part3/3-1.html">Part 3: ツール図鑑</a></li>
+      <li><a href="../part4/4-1.html">Part 4: プロンプト基礎</a></li>
+      <li><a href="../part5/5-1.html">Part 5: 実践ワーク</a></li>
+      <li><a href="../part6/6-1.html">Part 6: 副業カタログ</a></li>
+      <li><a href="../part7/7-1.html">Part 7: 0→1ロードマップ</a></li>
+      <li><a href="../part9/9-1.html">Part 9: 個別指導塾活用</a></li>
+    </ul>
+  </aside>
+
+  <article class="lesson-content">
+    <div class="lesson-header">
+      <span class="lesson-number">Part 8 · Lesson 4</span>
+      <h1 class="lesson-title">Claude Code / Cursor / MCP — エンジニアリング領域の最前線</h1>
+      <div class="lesson-meta"><span>⏱ 約7分で読める</span><span>🚀 応用編</span></div>
+    </div>
+
+    <div class="lesson-body">
+      <p>このレッスンは、非エンジニアの方には少し難しいかもしれません。でも、<strong>AIが"プログラミング"という領域でどこまで進化しているか</strong>を知ることで、AIの未来像が見えてきます。紹介のみですので、気軽に読んでください。</p>
+
+      <h2>Claude Code（再掲）</h2>
+
+      <p>Part 2-6 で詳しく解説したClaude Codeは、エンジニアリング領域の最前線です。2026年現在、プロの開発者の間で圧倒的支持を得ています。</p>
+
+      <h3>ポイント</h3>
+      <ul>
+        <li>コード生成の精度で業界トップクラス</li>
+        <li>複数ファイルのプロジェクトを扱える</li>
+        <li>自律的にテスト・修正を実行</li>
+        <li>料金：Pro $20、Max 5x $100、Max 20x $200</li>
+      </ul>
+
+      <h2>Cursor — AI組み込みエディタ</h2>
+
+      <p><strong>Cursor</strong>は、AIが組み込まれたコードエディタです。VSCode（プログラマー定番エディタ）をベースに、GPT-5.4やClaudeを統合。</p>
+
+      <h3>特徴</h3>
+      <ul>
+        <li><strong>エディタ内で直接AIとチャット</strong>：コードを見せながら質問</li>
+        <li><strong>自動補完</strong>：書いているコードを予測して候補を出す</li>
+        <li><strong>ファイル全体の理解</strong>：プロジェクト全体を読んで適切な提案</li>
+        <li><strong>リファクタリング</strong>：コードの改善を自律的に実行</li>
+      </ul>
+
+      <h3>料金</h3>
+      <ul>
+        <li>Free：限定的</li>
+        <li>Pro：$20/月</li>
+        <li>Business：$40/月</li>
+      </ul>
+
+      <h2>MCP（Model Context Protocol)</h2>
+
+      <p><strong>MCP</strong>は、Anthropicが2024年に発表したオープン標準プロトコル。AIモデルと外部ツール・データソースを繋ぐ"共通の接続仕様"です。</p>
+
+      <h3>MCPが解決する問題</h3>
+
+      <p>従来、AIを外部データと連携するには、各AIごとに独自の仕組みを作る必要がありました。MCPは、<strong>この連携部分を標準化</strong>します。</p>
+
+      <p>例えば：</p>
+      <ul>
+        <li>ClaudeをGoogle Driveに繋ぐ → MCPで簡単</li>
+        <li>ChatGPTをNotionに繋ぐ → MCPで簡単</li>
+        <li>自作ツールをAIに繋ぐ → MCPで簡単</li>
+      </ul>
+
+      <h3>MCPの意義</h3>
+
+      <p>これは地味に見えますが、実は<strong>AI業界のインフラ革命</strong>です。MCPの普及によって：</p>
+
+      <ul>
+        <li>AIと社内システムの連携が加速</li>
+        <li>個人でもAIカスタマイズが簡単に</li>
+        <li>AIのエコシステムが拡大</li>
+      </ul>
+
+      <p>2026年現在、MCPは急速に普及中。主要AI開発企業のほとんどがMCPをサポートしています。</p>
+
+      <h2>なぜこれらを紹介するのか</h2>
+
+      <div class="highlight-box">
+        <h3>💎 世界の最前線を知る価値</h3>
+        <p>これらのツールは、現時点であなたが直接使わないかもしれません。でも、<strong>「AIがどこまで進化しているのか」</strong>を知ることで、未来を正しく予測できます。</p>
+        <p>今、エンジニア界で起きているAI革命は、5年後には全業界に波及します。その時、<strong>「なんとなく知っていた」人と「全く知らなかった」人</strong>の差は、想像以上に大きくなります。</p>
+      </div>
+
+      <h2>非エンジニアが関わるなら？</h2>
+
+      <p>技術的な知識がなくても、以下の関わり方ができます：</p>
+
+      <ul>
+        <li><strong>Cursor</strong>で簡単なWebサイトを作る（HTML/CSS/JS）</li>
+        <li><strong>Claude Code</strong>でExcelの自動化スクリプトを作ってもらう</li>
+        <li><strong>MCP</strong>対応ツールを使って、Notion等のデータをAIで分析</li>
+      </ul>
+
+      <p>プログラマーでなくても、「AIに頼んで作ってもらう」という形で恩恵を受けられます。</p>
+
+      <div class="info-box">
+        <div class="info-box-title">🎯 おすすめの入り口</div>
+        <p>非エンジニアの方は、まず<strong>Claude Code</strong>を試してみてください。ターミナルを開いて「エクセルでこういう処理をするマクロ書いて」と頼むだけです。結果に驚くはず。</p>
+      </div>
+
+      <p>次はPart 8の最後、<strong>コンテキストエンジニアリングの応用編</strong>です。Part 4-5で学んだ基礎を、より実践的なレベルに引き上げます。</p>
+    </div>
+
+    <div class="lesson-nav">
+      <a href="8-3.html" class="prev">
+        <div class="lesson-nav-label">← Previous</div>
+        <div class="lesson-nav-title">8-3 エージェント時代</div>
+      </a>
+      <a href="8-5.html" class="next">
+        <div class="lesson-nav-label">Next →</div>
+        <div class="lesson-nav-title">8-5 コンテキストエンジニアリング応用</div>
+      </a>
+    </div>
+  </article>
+</div>
+
+<footer class="site-footer">
+  <div class="container">
+    <p>AI Mastery 特典 — 株式会社エヌイチ 個別指導塾ご予約者限定</p>
+    <p>© 2026 株式会社エヌイチ All rights reserved.</p>
+  </div>
+</footer>
+<script src="../js/main.js"></script>
+</body>
+</html>

@@ -1,0 +1,183 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>4-4 AIとの対話術 | AI Mastery</title>
+<meta name="robots" content="noindex, nofollow">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&family=Noto+Sans+JP:wght@400;500;700;800&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="../css/style.css">
+<link rel="stylesheet" href="../css/animations.css">
+</head>
+<body>
+<div class="progress-bar"></div>
+<header class="site-header">
+  <div class="container">
+    <a href="../index.html" class="site-logo">株式会社エヌイチ × AI Mastery</a>
+    <nav class="site-nav">
+      <a href="../index.html">目次</a>
+      <a href="4-1.html" class="nav-cta">Part 4</a>
+    </nav>
+  </div>
+</header>
+
+<div class="lesson-layout">
+  <aside class="lesson-sidebar">
+    <div class="sidebar-title">Part 4: プロンプト基礎</div>
+    <ul class="sidebar-nav">
+      <li><a href="4-1.html">4-1 プロンプトとは</a></li>
+      <li><a href="4-2.html">4-2 6要素の型</a></li>
+      <li><a href="4-3.html">4-3 Zero/Few-Shot</a></li>
+      <li><a href="4-4.html" class="active">4-4 AIとの対話術</a></li>
+      <li><a href="4-5.html">4-5 コンテキストエンジニアリング</a></li>
+      <li><a href="4-6.html">4-6 自分専用プロンプト</a></li>
+      <li><a href="4-7.html">4-7 やってはいけない3つ</a></li>
+    </ul>
+    <div class="sidebar-title" style="margin-top: 1.5rem;">他のPart</div>
+    <ul class="sidebar-nav">
+      <li><a href="../part0/0-1.html">Part 0: はじめに</a></li>
+      <li><a href="../part1/1-1.html">Part 1: AIの現在地</a></li>
+      <li><a href="../part2/2-1.html">Part 2: AIツール比較</a></li>
+      <li><a href="../part3/3-1.html">Part 3: ツール図鑑</a></li>
+      <li><a href="../part5/5-1.html">Part 5: 実践ワーク</a></li>
+      <li><a href="../part6/6-1.html">Part 6: 副業カタログ</a></li>
+      <li><a href="../part7/7-1.html">Part 7: 0→1ロードマップ</a></li>
+      <li><a href="../part8/8-1.html">Part 8: 応用編</a></li>
+      <li><a href="../part9/9-1.html">Part 9: 個別指導塾活用</a></li>
+    </ul>
+  </aside>
+
+  <article class="lesson-content">
+    <div class="lesson-header">
+      <span class="lesson-number">Part 4 · Lesson 4</span>
+      <h1 class="lesson-title">AIとの対話術 — 5往復で品質が激変する</h1>
+      <div class="lesson-meta"><span>⏱ 約6分で読める</span><span>⚡ プロンプト基礎</span></div>
+    </div>
+
+    <div class="lesson-body">
+      <p>多くの初心者は、<strong>「1回のプロンプトで完璧を求める」</strong>という勘違いをしています。これは大きな間違いです。</p>
+
+      <p>プロが使うAIは、<strong>対話</strong>で品質を引き上げていくのが基本。このレッスンでは、その"対話術"を解説します。</p>
+
+      <h2>初心者 vs プロの違い</h2>
+
+      <h3>初心者の使い方</h3>
+      <ol>
+        <li>プロンプトを送る</li>
+        <li>出てきた回答を見る</li>
+        <li>「まぁ、こんなもんか」と諦めてそのまま使う</li>
+      </ol>
+
+      <h3>プロの使い方</h3>
+      <ol>
+        <li>プロンプトを送る</li>
+        <li>出てきた回答を見る</li>
+        <li><strong>「ここをもう少し〇〇にして」と追加指示</strong></li>
+        <li>さらに改善</li>
+        <li>5往復ぐらいかけて、納得のいく結果に仕上げる</li>
+      </ol>
+
+      <p>この違いだけで、アウトプットのクオリティは天と地ほど変わります。</p>
+
+      <h2>対話術の5ステップ</h2>
+
+      <h3>Step 1：叩き台を作る</h3>
+      <p>最初のプロンプトは完璧である必要はありません。<strong>「とりあえず叩き台を出して」</strong>ぐらいの気持ちでOK。</p>
+      <pre>【プロンプト1】
+AIを使った副業について、30代会社員向けのブログ記事を書いてください（2000字）</pre>
+
+      <h3>Step 2：方向性を修正</h3>
+      <p>AIの回答を見て、<strong>全体の方向性が合っているか</strong>チェック。ズレていれば修正指示を送ります。</p>
+      <pre>【プロンプト2】
+ありがとうございます。全体的に良いのですが、もう少し「副業初心者の不安」に寄り添う視点を強めてください。
+「私にもできるかな」と思っている読者の気持ちに共感する文章にしてほしいです。</pre>
+
+      <h3>Step 3：細部を調整</h3>
+      <p>方向性が合ったら、<strong>文章の細部</strong>を詰めていきます。</p>
+      <pre>【プロンプト3】
+良くなりました。次に以下の修正をお願いします：
+- 導入の1段落目をもっと印象的に
+- 具体例を2つ追加（実際に始めた人のエピソード風で）
+- 最後の段落をもっと背中を押す感じに</pre>
+
+      <h3>Step 4：トーン・表現を磨く</h3>
+      <p>内容が固まったら、<strong>文体や表現</strong>を整えます。</p>
+      <pre>【プロンプト4】
+「〜です」「〜ます」の繰り返しが少し単調に感じます。
+文末を少し変化させ、リズムを良くしてください。あと、専門用語が3つほど残っているので、簡単な言葉に置き換えてください。</pre>
+
+      <h3>Step 5：最終仕上げ</h3>
+      <p>最後に、<strong>全体をもう一度チェック</strong>してもらいます。</p>
+      <pre>【プロンプト5】
+完璧に近いです。最後に、誤字脱字・事実誤認がないか全文をチェックして、気になる点があれば修正してください。</pre>
+
+      <h2>対話のコツ</h2>
+
+      <h3>① 具体的にフィードバックする</h3>
+      <p>❌ 「なんかイマイチ」<br>✅ 「導入が平凡すぎるので、読者の悩みにもっと刺さる書き出しに変えて」</p>
+
+      <h3>② 「どこを」「どう」変えるか明示</h3>
+      <p>「この部分をこう変えて」と明確に指示すると、AIは期待通りに動きます。</p>
+
+      <h3>③ 褒める + 修正</h3>
+      <p>「〇〇は良いですね。ただ△△だけ修正してください」と伝えると、AIは良い部分を保ちながら修正します。「全部変えて」と言うと、良い部分も失われます。</p>
+
+      <h3>④ 段階的に絞り込む</h3>
+      <p>1回の指示で「全部直して」ではなく、<strong>1〜2点ずつ段階的に修正</strong>する方が確実です。</p>
+
+      <h3>⑤ "いいね"と認めてから次へ</h3>
+      <p>「完璧」「ここまでは良い」と明示すると、AIはその部分を維持しようとします。</p>
+
+      <h2>対話時のNGパターン</h2>
+
+      <div class="info-box warning">
+        <div class="info-box-title">⚠️ やってはいけない対話</div>
+        <ul>
+          <li><strong>曖昧な指示</strong>：「もう少し良くして」→ AIはどう変えればいいかわからない</li>
+          <li><strong>一度に10個の修正</strong>：AIが混乱する。3個までが限度</li>
+          <li><strong>矛盾する指示</strong>：「もっと短く」と「詳しく書いて」を同時に</li>
+          <li><strong>諦める</strong>：1回でダメなら「AIは使えない」と思ってしまう</li>
+        </ul>
+      </div>
+
+      <h2>プロンプトログを残す</h2>
+
+      <p>対話を進めていくと、「途中でいい感じだったフレーズ」や「良いバージョン」が出てきます。これらは<strong>別の場所（メモ、Notion等）にコピペして保存</strong>しておきましょう。</p>
+
+      <p>AIとの対話は、記憶がリセットされる危険があります（会話が長くなりすぎると、前の文脈を忘れることがある）。良いものはその場で保存するのが鉄則です。</p>
+
+      <h2>対話の成功体験</h2>
+
+      <div class="highlight-box">
+        <h3>🔥 5往復の威力</h3>
+        <p>筆者の経験では、<strong>1回のプロンプトで得られる品質と、5往復した後の品質では、雲泥の差</strong>があります。1回目はスタート地点、5往復目がゴール。この認識を持てるかどうかで、AIの実用性が180度変わります。</p>
+        <p>初心者は1回で諦めますが、プロは5往復以上する。その結果、プロのアウトプットは桁違いになる。シンプルですがこれが真実です。</p>
+      </div>
+
+      <p>次のレッスンでは、2026年の新潮流<strong>「コンテキストエンジニアリング」</strong>を解説します。プロンプトエンジニアリングの次のステージです。</p>
+    </div>
+
+    <div class="lesson-nav">
+      <a href="4-3.html" class="prev">
+        <div class="lesson-nav-label">← Previous</div>
+        <div class="lesson-nav-title">4-3 Zero/Few-Shot</div>
+      </a>
+      <a href="4-5.html" class="next">
+        <div class="lesson-nav-label">Next →</div>
+        <div class="lesson-nav-title">4-5 コンテキストエンジニアリング</div>
+      </a>
+    </div>
+  </article>
+</div>
+
+<footer class="site-footer">
+  <div class="container">
+    <p>AI Mastery 特典 — 株式会社エヌイチ 個別指導塾ご予約者限定</p>
+    <p>© 2026 株式会社エヌイチ All rights reserved.</p>
+  </div>
+</footer>
+<script src="../js/main.js"></script>
+</body>
+</html>

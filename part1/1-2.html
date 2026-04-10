@@ -1,0 +1,179 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>1-2 AI・機械学習・生成AIの違い | AI Mastery</title>
+<meta name="robots" content="noindex, nofollow">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&family=Noto+Sans+JP:wght@400;500;700;800&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="../css/style.css">
+<link rel="stylesheet" href="../css/animations.css">
+</head>
+<body>
+<div class="progress-bar"></div>
+<header class="site-header">
+  <div class="container">
+    <a href="../index.html" class="site-logo">株式会社エヌイチ × AI Mastery</a>
+    <nav class="site-nav">
+      <a href="../index.html">目次</a>
+      <a href="1-1.html" class="nav-cta">Part 1</a>
+    </nav>
+  </div>
+</header>
+
+<div class="lesson-layout">
+  <aside class="lesson-sidebar">
+    <div class="sidebar-title">Part 1: AIの現在地</div>
+    <ul class="sidebar-nav">
+      <li><a href="1-1.html">1-1 なぜ今、AIで副業か</a></li>
+      <li><a href="1-2.html" class="active">1-2 AI・ML・生成AIの違い</a></li>
+      <li><a href="1-3.html">1-3 生成AIの仕組み</a></li>
+      <li><a href="1-4.html">1-4 AIの境界線</a></li>
+      <li><a href="1-5.html">1-5 ハルシネーション</a></li>
+      <li><a href="1-6.html">1-6 2026年AI業界マップ</a></li>
+    </ul>
+    <div class="sidebar-title" style="margin-top: 1.5rem;">他のPart</div>
+    <ul class="sidebar-nav">
+      <li><a href="../part0/0-1.html">Part 0: はじめに</a></li>
+      <li><a href="../part2/2-1.html">Part 2: AIツール比較</a></li>
+      <li><a href="../part3/3-1.html">Part 3: ツール図鑑</a></li>
+      <li><a href="../part4/4-1.html">Part 4: プロンプト基礎</a></li>
+      <li><a href="../part5/5-1.html">Part 5: 実践ワーク</a></li>
+      <li><a href="../part6/6-1.html">Part 6: 副業カタログ</a></li>
+      <li><a href="../part7/7-1.html">Part 7: 0→1ロードマップ</a></li>
+      <li><a href="../part8/8-1.html">Part 8: 応用編</a></li>
+      <li><a href="../part9/9-1.html">Part 9: 個別指導塾活用</a></li>
+    </ul>
+  </aside>
+
+  <article class="lesson-content">
+    <div class="lesson-header">
+      <span class="lesson-number">Part 1 · Lesson 2</span>
+      <h1 class="lesson-title">AI・機械学習・生成AIの違い（図解で3分理解）</h1>
+      <div class="lesson-meta"><span>⏱ 約5分で読める</span><span>📖 基礎知識編</span></div>
+    </div>
+
+    <div class="lesson-body">
+      <p>「AIって結局何？」と聞かれたら、あなたは答えられますか？ ニュースでは「AI」「機械学習」「ディープラーニング」「生成AI」という言葉が飛び交っていますが、これらの関係性を正しく理解している人は意外と少ないです。</p>
+
+      <p>このレッスンで<strong>3分で整理</strong>できるようにします。</p>
+
+      <h2>結論：入れ子構造になっている</h2>
+
+      <p>まず押さえておきたいのは、これらの言葉は<strong>「対立する概念」ではなく、入れ子構造」</strong>だということです。</p>
+
+      <pre>
+┌─────────────────────────────────┐
+│  AI（人工知能）                       │
+│  ┌───────────────────────────┐  │
+│  │  機械学習（Machine Learning）    │  │
+│  │  ┌─────────────────────┐  │  │
+│  │  │  ディープラーニング               │  │  │
+│  │  │  ┌───────────────┐  │  │  │
+│  │  │  │  生成AI              │  │  │  │
+│  │  │  │  （ChatGPT等）       │  │  │  │
+│  │  │  └───────────────┘  │  │  │
+│  │  └─────────────────────┘  │  │
+│  └───────────────────────────┘  │
+└─────────────────────────────────┘
+      </pre>
+
+      <p>外側にいくほど広い概念、内側にいくほど具体的な技術です。</p>
+
+      <h2>それぞれの定義をかみ砕いて</h2>
+
+      <h3>① AI（人工知能）— 一番広い概念</h3>
+
+      <p><strong>定義：</strong>人間の知能をコンピューターで再現しようとする技術の総称。</p>
+
+      <p>AIという言葉は実はとても曖昧で、「人間っぽい処理をするコンピューター全般」を指します。昔からある将棋ソフトも、スマホの顔認証も、全部AIです。</p>
+
+      <div class="info-box">
+        <div class="info-box-title">📌 例え話</div>
+        <p>「スポーツ」という言葉と同じ。野球もサッカーも水泳もスポーツだけど、全部違うもの。AIも同じで、中に色んなジャンルがあります。</p>
+      </div>
+
+      <h3>② 機械学習（Machine Learning / ML）— AIの中の一手法</h3>
+
+      <p><strong>定義：</strong>大量のデータから、コンピューター自身がパターンを学ぶ方法。</p>
+
+      <p>昔のAIは、人間が一つ一つルールを教え込む方式でした（ルールベース）。でも機械学習は違います。<strong>データを大量に渡すと、コンピューターが自動でパターンを見つけて学習する</strong>のです。</p>
+
+      <p>例：メールのスパムフィルターは「怪しいキーワードを含むメール」を数百万件読み込んで、自分で「これはスパムっぽい」というパターンを学びます。</p>
+
+      <h3>③ ディープラーニング — 機械学習の中の強力な手法</h3>
+
+      <p><strong>定義：</strong>人間の脳神経回路を模した「ニューラルネットワーク」を使う機械学習の一種。</p>
+
+      <p>機械学習の中でも、特に「深い層（deep）」を持つネットワークを使う方式。2012年頃から爆発的に進化して、画像認識・音声認識の精度を飛躍的に上げました。</p>
+
+      <p>例：写真に写っている動物を見分ける、音声を文字に起こす、将棋のAIなど、ここ10年のAIブームの主役です。</p>
+
+      <h3>④ 生成AI（Generative AI）— ここが今の主役</h3>
+
+      <p><strong>定義：</strong>既存のデータから学んだパターンを使って、<strong>新しいコンテンツを"生成"する</strong>AI。</p>
+
+      <p>これが2022年以降のブームの主役です。<strong>ChatGPT・Claude・Gemini・Midjourney</strong> など、あなたがニュースで聞くAIのほとんどが「生成AI」です。</p>
+
+      <ul>
+        <li><strong>文章を生成する生成AI</strong>：ChatGPT、Claude、Gemini</li>
+        <li><strong>画像を生成する生成AI</strong>：Midjourney、DALL-E、Stable Diffusion</li>
+        <li><strong>動画を生成する生成AI</strong>：Veo 3.1、Runway Gen-4.5、Kling</li>
+        <li><strong>音声を生成する生成AI</strong>：ElevenLabs、NotebookLMの音声機能</li>
+      </ul>
+
+      <h2>なぜ"生成AI"がこんなに話題になったのか</h2>
+
+      <p>それ以前のAIは、基本的に「判定する」「分類する」ことが中心でした（スパムかどうか、犬か猫か、など）。</p>
+
+      <p>生成AIの登場で、AIは<strong>「ゼロから作り出す」</strong>ことができるようになりました。これは革命的な変化です。なぜなら、人間の知的労働の多くは「何かを作り出す」ことだからです。</p>
+
+      <ul>
+        <li>文章を書く → 生成AIができる</li>
+        <li>絵を描く → 生成AIができる</li>
+        <li>コードを書く → 生成AIができる</li>
+        <li>音楽を作る → 生成AIができる</li>
+      </ul>
+
+      <p>あなたが「AIで副業する」と言うとき、<strong>実質的に扱うのはこの"生成AI"</strong>です。</p>
+
+      <h2>頭の中に残してほしいこと</h2>
+
+      <div class="highlight-box">
+        <h3>📚 3行まとめ</h3>
+        <ol>
+          <li><strong>AI</strong>は「人間っぽい処理をするコンピューター全般」という広い概念</li>
+          <li><strong>機械学習・ディープラーニング</strong>はAIを作る方法の一つ</li>
+          <li><strong>生成AI</strong>は「新しいものを作り出す」タイプのAIで、今のブームの主役</li>
+        </ol>
+      </div>
+
+      <p>この3つを区別できるだけで、AI関連のニュースや記事が一気に読めるようになります。会話でも「それは機械学習ですね」「それは生成AIの話ですね」と言えると、ちょっとカッコいい。</p>
+
+      <p>次のレッスンでは、この"生成AI"がそもそも<strong>どうやって文章を作っているのか</strong>、その仕組みの核心を解説します。ここを知ると、AIの限界と強みが見えてきます。</p>
+    </div>
+
+    <div class="lesson-nav">
+      <a href="1-1.html" class="prev">
+        <div class="lesson-nav-label">← Previous</div>
+        <div class="lesson-nav-title">1-1 なぜ今、AIで副業か</div>
+      </a>
+      <a href="1-3.html" class="next">
+        <div class="lesson-nav-label">Next →</div>
+        <div class="lesson-nav-title">1-3 生成AIの仕組み</div>
+      </a>
+    </div>
+  </article>
+</div>
+
+<footer class="site-footer">
+  <div class="container">
+    <p>AI Mastery 特典 — 株式会社エヌイチ 個別指導塾ご予約者限定</p>
+    <p>© 2026 株式会社エヌイチ All rights reserved.</p>
+  </div>
+</footer>
+<script src="../js/main.js"></script>
+</body>
+</html>
